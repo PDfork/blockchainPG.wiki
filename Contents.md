@@ -3,22 +3,22 @@
 ### - Definition of Task
 
 ### - General Strategy on how to solve the Task
-1) Architecture of the System
-2) Optimization Schemes
-3) The Update Procedure of the Variables
+###### 1) Architecture of the System
+###### 2) Optimization Schemes
+###### 3) The Update Procedure of the Variables
 
 
 ### - Ethereum
-1) Explanation of the used Frameworks and Applications
-2) Technical Requirements
+###### 1) Explanation of the used Frameworks and Applications
+###### 2) Technical Requirements
    
-   General Requirements  
-   Installation of Solidity and Geth  
-   Installation of NodeJS, Truffle and TestRPC  
-3) Ready-To-Use Examples
+   - General Requirements  
+   - Installation of Solidity and Geth  
+   - Installation of NodeJS, Truffle and TestRPC  
+###### 3) Ready-To-Use Examples
 
-   SumWebApp  
-   The Closed Loop of Distributed Optimization  
+   - SumWebApp  
+   - The Closed Loop of Distributed Optimization  
 
 
 
