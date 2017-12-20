@@ -19,8 +19,11 @@
 
   - SumWebApp  
   - The Closed Loop of Distributed Optimization  
-  -
+#### 4) How to create a Network
 
+  - Genesis File Creation  
+  - Network Creation using Truffle
+  - Node and Account Creation
 
 
 ### - Hyperledger
