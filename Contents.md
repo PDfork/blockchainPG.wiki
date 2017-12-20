@@ -10,11 +10,11 @@
 
 ### - Ethereum
 1) Explanation of the used Frameworks and Applications
-2) Technical Requirements
+2) Technical Requirements  
    General Requirements  
    Installation of Solidity and Geth  
    Installation of NodeJS, Truffle and TestRPC  
-3) Ready-To-Use Examples
+3) Ready-To-Use Examples  
    SumWebApp  
    The Closed Loop of Distributed Optimization  
 
