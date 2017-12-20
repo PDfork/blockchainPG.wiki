@@ -21,7 +21,7 @@
 ######  - Genesis File Creation  
 ######  - Network Creation using Truffle
 ######  - Node and Account Creation
-
+#####  5) How to Deploy a new SmartContract
 
 ### - Hyperledger
 
