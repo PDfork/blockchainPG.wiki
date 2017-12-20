@@ -9,20 +9,18 @@
 
 
 ### - Ethereum
-  1) Explanation of the used Frameworks and Applications
-  2) Technical Requirements
-#####           - General Requirements  
+######  1) Explanation of the used Frameworks and Applications
+######  2) Technical Requirements
+#####  - General Requirements  
 #####  - Installation of Solidity and Geth  
 #####  - Installation of NodeJS, Truffle and TestRPC  
-  3) Ready-To-Use Examples
-
-######  - SumWebApp  
-######  - The Closed Loop of Distributed Optimization  
-  4) How to create a Network
-
-######  - Genesis File Creation  
-######  - Network Creation using Truffle
-######  - Node and Account Creation
+######  3) Ready-To-Use Examples
+#####  - SumWebApp  
+#####  - The Closed Loop of Distributed Optimization  
+######  4) How to create a Network
+#####  - Genesis File Creation  
+#####  - Network Creation using Truffle
+#####  - Node and Account Creation
 
 
 ### - Hyperledger
