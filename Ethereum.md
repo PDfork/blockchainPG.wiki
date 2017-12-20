@@ -22,8 +22,11 @@ sth here
 
 ## 4) How to create a Network
 ### Genesis File Creation
+sth here
 ### Network Creation using Truffle
+sth here
 ### Node and Account Creation
+sth here
 
 
 ## 5) How to Deploy a new SmartContract
