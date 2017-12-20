@@ -10,7 +10,7 @@ sth here
 ### Installation of Solidity and Geth
 sth here
 ### Installation of NodeJS, Truffle and TestRPC
-sth here
+Truffle Installation [here](http://www.techtonet.com/how-to-install-and-execute-truffle-on-an-ubuntu-16-04/) 
 
 ## 3) Ready-To-Use Examples
 ### SumWebApp
