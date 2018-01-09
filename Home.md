@@ -1,14 +1,14 @@
 # Contents of the wiki
 
-## Definition of Task
+## [[1 Definition of Task]]
 
-## General Strategy on how to solve the Task
+## [[2 General Strategy]]
 ### 1) Architecture of the System
 ### 2) Optimization Schemes
 ### 3) The Update Procedure of the Variables
 
 
-## Ethereum
+## [[3 Ethereum]]
 ### 1) Explanation of the used Frameworks and Applications
 ### 2) Technical Requirements
 - General Requirements  
@@ -24,5 +24,5 @@
 - SumWebApp  
 - The Closed Loop of Distributed Optimization  
 
-## Hyperledger
+## [[4 Hyperledger]]
 ### 1) ...
