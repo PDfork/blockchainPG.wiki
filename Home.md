@@ -16,11 +16,13 @@
 - Installation of NodeJS, Truffle and TestRPC  
 ### 3) How to create a Network
 - Genesis File Creation  
-- Node, account and network Creation  
-- Building a web application with Truffle
-### 4) How to Deploy a new SmartContract  
+- Node, Account and Network Creation
+### 4) Web Application with Truffle
+- Deploying a Smart Contract  
+- Programming the Web Interface  
+- Running the Application
 ### 5) Ready-To-Use Examples
-- Auxiliary Scripts that make life easy
+- Auxiliary Scripts that make life easy  
 - SumWebApp  
 - The Closed Loop of Distributed Optimization  
 
