@@ -5,7 +5,7 @@ sth here
 
 
 ## 2) Optimization Schemes
-sth here
+![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/NetworkStructure.svg)
 
 
 ## 3) The Update Procedure of the Variables
