@@ -28,11 +28,84 @@ sth here
 ## 4) How to create a Network
 ### Genesis File Creation
 Puppeth Tutorial here
+
+Create a new blockchain genesis file with puppeth. This specifies the first block of the new blockchain, as well as gives the users some ether to start with.
+
+$ puppeth
+Please specify a network name to administer (no spaces, please)
+> EthereumTestNet
+
+What would you like to do? (default = stats)
+1. Show network stats
+2. Configure new genesis
+3. Track new remote server
+4. Deploy network components
+> 2
+
+Which consensus engine to use? (default = clique)
+1. Ethash - proof-of-work
+2. Clique - proof-of-authority
+> 2
+
+How many seconds should blocks take? (default = 15)
+> 10
+
+Which accounts are allowed to seal? (mandatory at least one)
+
+(addresses from the account creation above, replace with your own)
+> 0x{ADDR1}
+> 0x{ADDR2}
+> 0x{ADDR3}
+> 0x<ENTER>
+
+Which accounts should be pre-funded? (advisable at least one)
+> 0x{ADDR1}
+> 0x{ADDR2}
+> 0x{ADDR3}
+> 0x<ENTER>
+
+Specify your chain/network ID if you want an explicit one (default = random)
+> <ENTER>
+
+Anything fun to embed into the genesis block? (max 32 bytes)
+> <ENTER>
+
+What would you like to do? (default = stats)
+1. Show network stats
+2. Save existing genesis
+3. Track new remote server
+4. Deploy network components
+> 2
+
+Which file to save the genesis into? (default = EthereumTestNet.json)
+> <ENTER>
+
+What would you like to do? (default = stats)
+1. Show network stats
+2. Save existing genesis
+3. Track new remote server
+4. Deploy network components
+> <CTRL-C>
+
+
 ### Network Creation using Truffle
 sth here
+
 ### Node and Account Creation
 sth here
 
+Create the following directory structure and enter the EthereumTestNet directory.
+EthereumTestNet
+|-- node1
+|-- node2
+|-- node3
+
+Create two accounts on different nodes. Passwords are not necessary for a local network.
+$ geth --datadir node1 account new
+$ geth --datadir node2 account new
+$ geth --datadir node3 account new
+
+geth will print out the address for each user, which is like an identifier. 
 
 ## 5) How to Deploy a new SmartContract
 (maybe:) General Structure of smart contracts
