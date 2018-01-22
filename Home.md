@@ -25,6 +25,6 @@
 - Auxiliary Scripts that make life easy  
 - SumWebApp  
 - The Closed Loop of Distributed Optimization  
-
+### 6) Troubleshooting
 ## [[4 Hyperledger]]
 ### 1) ...
