@@ -10,7 +10,9 @@ By the simple words,Ethereum is an open software platform based on blockchain te
 1.A contract which is written as a piece of code  into the blockchain and individuals are anonymous,but the contract is the ledger.
 2.A triggering event like an expiration date and strike price is hit and the contract executes itself according to the oded terms.
 3.Regulators can use the blockchain to understand the activity in the market while maintaining the privacy of individual actor's positions.
-
+## What is testnet?
+Testnets simulate the Ethereum network and EVM. They allow developers to upload and interact with smart contracts without paying the cost of gas.
+Smart contracts must pay gas for their computations on the Ethereum network. If you rent the Ethereum network to run a contract, you have to pay. However, testnets provide free or unlimited gas. That allows developers to test contracts without having to pay real money for their execution.
 ## 2) Technical Requirements
 ### General Requirements
 Ubuntu 16.04
