@@ -10,7 +10,7 @@ By the simple words,Ethereum is an open software platform based on blockchain te
 1.A contract which is written as a piece of code  into the blockchain and individuals are anonymous,but the contract is the ledger.
 2.A triggering event like an expiration date and strike price is hit and the contract executes itself according to the oded terms.
 3.Regulators can use the blockchain to understand the activity in the market while maintaining the privacy of individual actor's positions.
-## ## # Connecting to a private test net
+## Connecting to a private test net
 Sometimes you might not want to connect to the live public network; instead you can choose to create your own private testnet. This is very useful if you don't need to test public contracts and want just to try- or develop on the technology. Since you are the only member of your private network you are responsible for finding all blocks, validating all transactions and executing all smart contracts. This makes development cheaper and easier as you have the ability to flexibly control the inclusion of transactions in your own personal blockchain.
 
 ## 2) Technical Requirements
