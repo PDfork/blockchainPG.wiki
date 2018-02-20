@@ -7,9 +7,9 @@ This is the Wikipage for the realization of distributed optimization using block
 By the simple words,Ethereum is an open software platform based on blockchain technology that enables developers to build and deploy decentralized applications.
 ## **What is a smart contract?**
 [Smart contract](https://blockgeeks.com/guides/smart-contracts/) is just a phrase used to describe computer code that can facilitate the exchange of money, content, property, shares, or anything of value. When running on the blockchain a smart contract becomes like a self-operating computer program that automatically executes when specific conditions are met. Because smart contracts run on the blockchain, they run exactly as programmed without any possibility of censorship, downtime, fraud or third party interference.
-1.A contract which is written as a piece of code  into the blockchain and individuals are anonymous,but the contract is the ledger.
-2.A triggering event like an expiration date and strike price is hit and the contract executes itself according to the oded terms.
-3.Regulators can use the blockchain to understand the activity in the market while maintaining the privacy of individual actor's positions.
+### 1.A contract which is written as a piece of code  into the blockchain and individuals are anonymous,but the contract is the ledger.
+### 2.A triggering event like an expiration date and strike price is hit and the contract executes itself according to the oded terms.
+### 3.Regulators can use the blockchain to understand the activity in the market while maintaining the privacy of individual actor's positions.
 ## Connecting to a private test net
 Sometimes you might not want to connect to the live public network; instead you can choose to create your own private testnet. This is very useful if you don't need to test public contracts and want just to try- or develop on the technology. Since you are the only member of your private network you are responsible for finding all blocks, validating all transactions and executing all smart contracts. This makes development cheaper and easier as you have the ability to flexibly control the inclusion of transactions in your own personal blockchain.
 
