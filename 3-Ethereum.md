@@ -33,7 +33,8 @@ Internet Access
 
 ### Installation of NodeJS, Truffle and TestRPC
 Truffle Installation [here](http://www.techtonet.com/how-to-install-and-execute-truffle-on-an-ubuntu-16-04/) 
-
+### How to update nodeJS to the latest version?
+latest versions [here](https://askubuntu.com/questions/426750/how-can-i-update-my-nodejs-to-the-latest-version)
 ## 3) Ready-To-Use Examples
 ### Auxiliary Scripts
 sth about start.sh and init.sh
