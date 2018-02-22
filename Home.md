@@ -34,6 +34,7 @@
  - Go Programming Language
  - Node.js Runtime and NPM
  - Python 2.7
+ - Git
 ### 3) How to build a Network
 ### 4) Setting up Chaincode Development Environment 
  - Create genesis block for the orderer. 
