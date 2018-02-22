@@ -23,7 +23,26 @@ Internet Access
 * `sudo apt-get -y update && sudo apt-get -y upgrade`
 * `sudo apt-get -y install git curl npm nodejs`
 ### Install Geth
-
+1. Install necessary packages:
+* `sudo apt-get install software-properties-common`
+* `sudo add-apt-repository -y ppa:ethereum/ethereum`
+* `sudo apt-get update`
+* `sudo apt-get install ethereum solc`
+2. Choose a folder to set up your network and nodes, in the following denoted as `{gethdir} `
+3. Make some node folders `{node#}` before configuring the network 
+4. Add accounts to the nodes by executing following command line in `{gethdir}`:
+`geth --datadir {node#} account new`
+5. Configure your network with Puppeth (comes with Geth >= 1.6)
+* Referring to: https://modalduality.org/posts/puppeth/
+6. Init your nodes with your` {testnet}.json` by typing foreach node:
+* `geth --datadir {node#} init {testnet}.json`
+Following flags could be added:` --networkid #` for specifying the network ID, `--port # `for specifying the port, `--nodiscover` disables automatic adding, `--maxpeers #` to limit the number of peers,` --rpc` enables the RPC interface and `--rpcport #` specifies the RPC port.
+Note that the RPC flag is important for connecting to the web interface!
+7. Once the nodes are initialized, one can start the servers with several commands:
+* `geth [flags]`: Starts the Geth server and displays informations.
+* `geth [flags] console`: Starts the server with a javascript console, informations will be displayed inbetween the commands.
+* `geth [flags] attach ipc:{node#}/geth.ipc`: Attaches a console to an already running server.
+8. Play around and test your network!
 ### [Install SolC](https://github.com/ethereum/go-ethereum/wiki/Contract-Tutorial) on Ubuntu
 * `sudo add-apt-repository ppa:ethereum/ethereum`
 * `sudo apt-get update`
