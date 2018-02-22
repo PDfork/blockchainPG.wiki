@@ -44,4 +44,5 @@
  - Compile the chaincode and start executing. 
  - Install and Instantiate the chaincode on the peer. 
 ### 5) Hyperledger Composer
+### 6) Troubleshooting
 
