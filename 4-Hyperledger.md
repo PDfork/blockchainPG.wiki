@@ -1,3 +1,3 @@
-# Introduction to Hyperledger Fabric
-## How to build a Network
-### Setting up Chaincode Development Environment
+# 1-Introduction to Hyperledger Fabric
+## 2-How to build a Network
+### 3-Setting up Chaincode Development Environment
