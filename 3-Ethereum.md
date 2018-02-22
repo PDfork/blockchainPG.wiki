@@ -43,13 +43,6 @@ Note that the RPC flag is important for connecting to the web interface!
 * `geth [flags] console`: Starts the server with a javascript console, informations will be displayed inbetween the commands.
 * `geth [flags] attach ipc:{node#}/geth.ipc`: Attaches a console to an already running server.
 8. Play around and test your network!
-### [Install SolC](https://github.com/ethereum/go-ethereum/wiki/Contract-Tutorial) on Ubuntu
-* `sudo add-apt-repository ppa:ethereum/ethereum`
-* `sudo apt-get update`
-* `sudo apt-get install solc`
-* `which solc`
-
-
 ### Installation of NodeJS, Truffle and TestRPC
 Truffle Installation [here](http://www.techtonet.com/how-to-install-and-execute-truffle-on-an-ubuntu-16-04/) 
 ### How to update nodeJS to the latest version?
