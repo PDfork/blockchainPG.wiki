@@ -19,28 +19,29 @@ Step1:Open oneterminal and run the following command:
 ##  docker-compose -f docker-compose-cli.yaml up -d
 ## Environment variables
 For the following CLI commands against peer0.org1.example.com to work, we need to preface our commands with the four environment variables given below. These variables for peer0.org1.example.com are baked into the CLI container, therefore we can operate without passing them. HOWEVER, if you want to send calls to other peers or the orderer, then you will need to provide these values accordingly. Inspect the docker-compose-base.yaml for the specific paths:
-## Step2 :run the following commands
-# Environment variables for PEER0
+## Step2 
+##  Environment variables for PEER0
+run the following commands
 ##CORE_PEER_MSPCONFIGPATH=/opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp
 ##CORE_PEER_ADDRESS=peer0.org1.example.com:7051
 ##CORE_PEER_LOCALMSPID="Org1MSP"
 ##CORE_PEER_TLS_ROOTCERT_FILE=/opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt
-## Step3:Create & Join Channel
+## Step3
+## Create & Join Channel
 We will enter the CLI container using the docker exec command
-## Run the following commands:
+Run the following commands
 ##docker exec -it cli bash
-If successful you should see the following:
+If successful you should see the following
 root@0d78bb69300d:/opt/gopath/src/github.com/hyperledger/fabric/peer#
 ## Next
- we are going to pass in the generated channel configuration transaction artifact that we created in the Create a Channel Configuration Transaction section (we called it channal.tx) to the orderer as part of the create channel request.
-Run the following commands
-##export CHANNEL_NAME=ch1
+ we are going to pass in the generated channel configuration transaction artifact that we created in the Create a Channel Configuration Transaction section (we called it channal.tx) to the orderer as part of the create channel request
 
 -the channel.tx file is mounted in the channel-artifacts directory within your CLI container
 -as a result, we pass the full path for the file
 -we also pass the path for the orderer ca-cert in order to verify the TLS handshake
 -be sure to export or replace the $CHANNEL_NAME variable appropriately
-
+Run the following commands
+##export CHANNEL_NAME=ch1
 ##peer channel create -o orderer.example.com:7050 -c ch1 -f ./channel-artifacts/Channel.tx --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem
 
 This command returns a genesis block - <ch1.block> - which we will use to join the channel. It contains the configuration information specified in channel.tx If you have not made any modifications to the default channel name, then the command will return you a proto titled ch1.block.
@@ -50,7 +51,7 @@ This command returns a genesis block - <ch1.block> - which we will use to join t
 - the <channel-ID.block> was returned by the previous command
 - if you have not modified the channel name, you will join with mychannel.block
 - if you have created a different channel name, then pass in the appropriately named block
-## Run the following commands
+Run the following commands
  ##peer channel join -b mychannel.block
 You can make other peers join the channel as necessary by making appropriate changes in the four environment variables we used in the Environment variables section, above.
 ## Install & Instantiate Chaincode
@@ -89,6 +90,8 @@ Always start your network fresh. Use the following command to remove artifacts, 
 You will see errors if you do not remove old containers and images.
 If you see Docker errors, first check your docker version (Prerequisites), and then try restarting your Docker process. Problems with Docker are oftentimes not immediately recognizable. For example, you may see errors resulting from an inability to access crypto material mounted within a container.
 If they persist remove your images and start from scratch
+
 ##docker rm -f $(docker ps -aq)
+
 ##docker rmi -f $(docker images -q)
 
