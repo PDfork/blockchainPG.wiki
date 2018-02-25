@@ -12,11 +12,13 @@
 First : Install prerequisites
 Before we begin, if you haven’t already done so, you may wish to check that you have all the Prerequisites installed on the platform(s) on which you’ll be developing blockchain applications and/or operating Hyperledger Fabric.
 
-### Git clone: https://github.com/PDfork/blockchainPG/blob/master/hyperledger/LocalOptim.tar.gz
+### Git clone: https://github.com/PDfork/blockchainPG/blob/master/hyperledger/Local Optim.tar.gz
+unzip the file in a dirctory
 ### Start the network
 We want to go through the commands manually in order to expose the syntax and functionality of each call.
 ## Step1:
-Open a Terminal and run the following command:
+Open a Terminal: 
+navigate where the folder local optim ist and run the following command:
 
 ##docker-compose -f docker-compose-cli.yaml up -d
 ## Environment variables
