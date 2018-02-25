@@ -49,10 +49,16 @@ Truffle Installation [here](http://www.techtonet.com/how-to-install-and-execute-
 latest versions [here](https://askubuntu.com/questions/426750/how-can-i-update-my-nodejs-to-the-latest-version)
 ## 3) Ready-To-Use Examples
 ### Auxiliary Scripts
-sth about start.sh and init.sh
-
+* initializing and setting up the network by using two **init** and **start** shell scripts
+* Use the `bash` command to execute them.
 ### SumWebApp
-sth here
+**Step by step**:
+1. Download with wget https://github.com/PDfork/blockchainPG/blob/master/Ethereum/SumWebApp/Summation.tar.gz and unzip the Summation.tar.gz with tar -zxvf Summation.tar.gz
+2. Run first the development network of truffle with `truffle develop` inside of the Summation folder.
+3. Run in another terminal the web server with `npm run dev` also inside of the Summation folder.
+4. Deploy the contracts by typing in the development terminal of truffle `deploy`
+5. Now you can access the webinterface at http://localhost:8080
+
 ### The Closed Loop of Distributed Optimization
 sth here
 
