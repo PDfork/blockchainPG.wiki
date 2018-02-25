@@ -1,4 +1,4 @@
-# Setting up Chaincode Development Environment Using Hyperledger Fabric V1.0
+## Setting up Chaincode Development Environment Using Hyperledger Fabric V1.0
 
  we present the procedure to start fabric environment in development mode. The dev mode can be used during chaincode development and testing. In production mode, chaincodes are started and managed by the fabric itself. Whereas, in development mode, we need to start the chaincode manually on a peer. To start a development environment, we need to perform the following seven tasks:
 1. Create genesis block for the orderer. 
