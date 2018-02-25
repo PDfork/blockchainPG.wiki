@@ -1,4 +1,4 @@
-# Contents of the wiki
+# Table of Contents:
 
 ## [[1 Definition of Task]]
 
