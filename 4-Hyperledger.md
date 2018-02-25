@@ -18,7 +18,7 @@ We want to go through the commands manually in order to expose the syntax and fu
 ## Step1:
 Open a Terminal and run the following command:
 
-##  docker-compose -f docker-compose-cli.yaml up -d
+##docker-compose -f docker-compose-cli.yaml up -d
 ## Environment variables
 For the following CLI commands against peer0.org1.example.com to work, we need to preface our commands with the four environment variables given below. These variables for peer0.org1.example.com are baked into the CLI container, therefore we can operate without passing them. HOWEVER, if you want to send calls to other peers or the orderer, then you will need to provide these values accordingly. Inspect the docker-compose-base.yaml for the specific paths:
 ## Step2 
@@ -104,17 +104,20 @@ Now run the following commands to get Newlamda:
 
 ## Finally, query Lambda
 
-peer chaincode query -n mycc -c '{"Args":["query","Lambda"]}' -C myc
+##peer chaincode query -n mycc -c '{"Args":["query","Lambda"]}' -C myc
 
 ### Troubleshooting
 Always start your network fresh. Use the following command to remove artifacts, crypto, containers and chaincode images
 
-## ./byfn.sh -m down
+##./byfn.sh -m down
 
 ## Note
 You will see errors if you do not remove old containers and images.
 If you see Docker errors, first check your docker version (Prerequisites), and then try restarting your Docker process. Problems with Docker are oftentimes not immediately recognizable. For example, you may see errors resulting from an inability to access crypto material mounted within a container.
 If they persist remove your images and start from scratch
+
+Run the following commands:
+##docker stop $(docker ps -aq)
 
 ##docker rm -f $(docker ps -aq)
 
