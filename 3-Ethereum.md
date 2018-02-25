@@ -2,7 +2,7 @@
 This is the Wikipage for the realization of distributed optimization using blockchain technology on a Ethereum chain.
 
 ## 1) Explanation of the used Frameworks and Applications
-//Flowchart and additional explanations
+![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/NetworkStructure.svg)
 ## What is [Ethereum](https://www.ethereum.org/)?
 By the simple words,Ethereum is an open software platform based on blockchain technology that enables developers to build and deploy decentralized applications.
 ## **What is a smart contract?**
