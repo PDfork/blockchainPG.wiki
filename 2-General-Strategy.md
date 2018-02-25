@@ -1,12 +1,26 @@
-# General Strategy on how to solve the Task
+# General strategy for a solution
 
 ## 1) Architecture of the System
-sth here 
+If we consider a chemical plant site with multiple factories, a coordinator is needed to ensure a balance between production and consumption of the shared resources. By introducing the blockchain technology as a mean for the coordination, the general strategy is to use the blockchain itself as a global decentralized coordinator. The global coordination of all factories should be done by a code inside of the blockchain which should be accessible by all factories individually. The access of the blockchain is done by a local interface which is connected to the global code (the coordinator). Each local interface computes its optimal state for the shared resources respecting to the transfer prize. The new values are send to the coordinator and after a global update the local interface receives the new transfer prize. Therefore we can define following relations:
+- Decentralized blockchain code as the coordinator
+   - Responsible for the update of the transfer prize
+   - Accessible by all local interfaces
+- Local interfaces as subsystems or nodes
+   - Connected to the coordinator
+   - Application for updating the states and receiving the transfer prize
 
-
-## 2) Optimization Schemes
-![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/NetworkStructure.svg)
-
+## 2) Optimization Scheme
+1. Initialization of the shared resources and the transfer prize  
+2. Local optimization of the subsystems  
+   - Getting the transfer prize from the coordinator
+   - Calculation of the new states
+   - Sending the new states to the coordinator
+3. Check convergence or termination criterion
+   - Go on if not met
+   - Otherwise, end optimization
+4. Update by the coordinator
+   - Check if all states are updated
+   - If yes, compute the new transfer prize and proceed with a new iteration (go back to step 2)
 
 ## 3) The Update Procedure of the Variables
 ![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/UpdateProcedure.png)
