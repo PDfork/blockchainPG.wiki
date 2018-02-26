@@ -10,7 +10,7 @@ Hypeledger had till November 2017 7seven versions of the platform. Every version
 
 Hyperledger Composer is installed over a Hyperledger Fabric network. This means that from the point of view of Fabric, Composer is a chain code (a piece of software routine installed over the Fabric Network).  Also, Hyperledger Fabric is installed over a Docker Network, which in turns means for Docker, Hypeledger Fabric is just a running service or application. Docker is a network of interconnected “containers”. A container is a piece of  software installed over the kernel of the Host OS  that allows to install and run applications without interfering or depending on it. A container can be understood as a Virtual Machine of small size. Also a fundamental concept of containers are the images. An image is a template that defines the functions and thus the behaviour of the container. These images can be downloaded from the open repository or they can be constructed to meet specific needs. 
 
-# 2 Description of the developed system. 
+# 2. Description of the developed system. 
 
 The Docker network is based in docker-composer.yaml files where every single participant of the network with their specific functions are described. This files. To deploy the Composer network three files are needed:  
 
@@ -111,9 +111,9 @@ If the system was stared before or if another Fabric network was deployed previo
 
 After these all containers and images are eliminated and a clean start up can be made. 
 
-## 3.2 Sequence of starting up the services 
+## 3.2. Sequence of starting up the services 
 
-### 3.2.1 Download the files. 
+### 3.2.1. Download the files. 
 
 Since the network was already created, there is only need to deploy the system then to start it. So first the folder production-network should be downloaded and unzipped inside the fabric-tools folder. The final result after compiling the composer definition is a file with a .bna extension (business network archive).  This file has to be downloaded from the git repository and placed inside the produc-network folder. 
 
@@ -134,7 +134,7 @@ Finally, create the rest API by executing:
 
 Whe stablishing the REST API, the system will ask for a credential. Provide the admin@production-network.card with password (if needed) adminpw. At the end of the deploying, the REST API should be running. This terminal can not be closed or the REST API should stop. From a search engine the rest can be acceded at http://localhost:3000/explorer. If the host can be acceded by other computers (defined network), by replacing “localhost” with the ip address of the host, they can access the server and thus interact with it.
 
-#4. Definition of the blockchain database. 
+# 4. Definition of the blockchain database. 
 
 The definition of the blockchain can be founded in the cto file. This system has:
 
