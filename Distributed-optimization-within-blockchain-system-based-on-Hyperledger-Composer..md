@@ -32,9 +32,9 @@ The value of lambda is published in the chain so that every peer participant can
 
 To perform the last step, the chain is read form each peer with Python and the algorithm of the local optimization also can write back to the chain the updates of production.
 
-#3. Sequence to deploy and test the system.
+# 3. Sequence to deploy and test the system.
 
-##3.1. Installing all the requirements.
+## 3.1. Installing all the requirements.
 
 The web site of Hyperledger Github enlist the following as requirements needed:
 
@@ -50,7 +50,7 @@ The web site of Hyperledger Github enlist the following as requirements needed:
 
 • Python: 2.7.x • VSCode or other text editor.
 
-##3.1.1. Sequence of installation:
+## 3.1.1. Sequence of installation:
 
 • npm install -g composer-cli ◦ npm install -g generator-hyperledger-composer ◦ npm install -g composer-rest-server ◦ npm install -g yo
 
@@ -111,13 +111,13 @@ If the system was stared before or if another Fabric network was deployed previo
 
 After these all containers and images are eliminated and a clean start up can be made. 
 
-##3.2 Sequence of starting up the services 
+## 3.2 Sequence of starting up the services 
 
-###3.2.1 Download the files. 
+### 3.2.1 Download the files. 
 
 Since the network was already created, there is only need to deploy the system then to start it. So first the folder production-network should be downloaded and unzipped inside the fabric-tools folder. The final result after compiling the composer definition is a file with a .bna extension (business network archive).  This file has to be downloaded from the git repository and placed inside the produc-network folder. 
 
-###3.2.2. Sequence to start the system. 
+### 3.2.2. Sequence to start the system. 
 
 From inside the fabric-tools folder, open a terminal an run  ./startFabric.sh and then ./createComposerProfile.sh. If other Fabric networks were previously created , run ./teardownFabric.sh and  ./teardownAllDocker.sh. For the last command choose option 1 when asked. From inside the unzipped folder, open a terminal an execute composer runtime install --card PeerAdmin@production-network --businessNetworkName production-network then execute composer network start --card PeerAdmin@production-network --networkAdmin admin --networkAdminEnrollSecret adminpw --archiveFile production-network@0.1.11.bna
 
