@@ -1,17 +1,30 @@
 # 1.Introduction. 
+
 Hyperledger is the open blockchain system created and backed by the Linux Foundation. The version used to develop the current soultion is the Hyperledger Composer.
 
-## 1.1. Description of Hyperledger Composer. Hypeledger had till November 2017 7seven versions of the platform. Every version is intended to solve an specific scope of the potential solutions a blockchain system can offer. Hyperledger Fabric is the version created to serve as a base for development of industrial and trading solutions. IBM, a supporter and developer of the system, created a version over the Hypeledger Fabric called Composer which is intended to make easy and fast the deployment of blockchain systems. The main advantage of the Composer is to provide a REST API that can be interacted by http commands such as POST or GET with json objects. This permits to expand the options to interact with the blockchain such as mobile and web applications.
+## 1.1. Description of Hyperledger Composer. 
 
-## 1.2. Structure of Hyperledger Composer. Hyperledger Composer is installed over a Hyperledger Fabric network. This means that from the point of view of Fabric, Composer is a chain code (a piece of software routine installed over the Fabric Network).  Also, Hyperledger Fabric is installed over a Docker Network, which in turns means for Docker, Hypeledger Fabric is just a running service or application. Docker is a network of interconnected “containers”. A container is a piece of  software installed over the kernel of the Host OS  that allows to install and run applications without interfering or depending on it. A container can be understood as a Virtual Machine of small size. Also a fundamental concept of containers are the images. An image is a template that defines the functions and thus the behaviour of the container. These images can be downloaded from the open repository or they can be constructed to meet specific needs. 
+Hypeledger had till November 2017 7seven versions of the platform. Every version is intended to solve an specific scope of the potential solutions a blockchain system can offer. Hyperledger Fabric is the version created to serve as a base for development of industrial and trading solutions. IBM, a supporter and developer of the system, created a version over the Hypeledger Fabric called Composer which is intended to make easy and fast the deployment of blockchain systems. The main advantage of the Composer is to provide a REST API that can be interacted by http commands such as POST or GET with json objects. This permits to expand the options to interact with the blockchain such as mobile and web applications.
 
-# 2 Description of the developed system. The Docker network is based in docker-composer.yaml files where every single participant of the network with their specific functions are described. This files. To deploy the Composer network three files are needed:  
+## 1.2. Structure of Hyperledger Composer. 
 
-## 1. Architecture of the network. A file with CTO extension where the structure of the database (blockchain) is described in terms of templates of the all participants of the system. A participant can be a user, an idustry, a comodity, a currency, etc. 
+Hyperledger Composer is installed over a Hyperledger Fabric network. This means that from the point of view of Fabric, Composer is a chain code (a piece of software routine installed over the Fabric Network).  Also, Hyperledger Fabric is installed over a Docker Network, which in turns means for Docker, Hypeledger Fabric is just a running service or application. Docker is a network of interconnected “containers”. A container is a piece of  software installed over the kernel of the Host OS  that allows to install and run applications without interfering or depending on it. A container can be understood as a Virtual Machine of small size. Also a fundamental concept of containers are the images. An image is a template that defines the functions and thus the behaviour of the container. These images can be downloaded from the open repository or they can be constructed to meet specific needs. 
 
-## 2. Permissions for each participant. A file with ACL extension where the permissions to access, read, write or erase values to the blockchain are specified.  Only participants that have certain characteristics  can be assigned a permission (i.e. commodities cannot be assigned). 
+# 2 Description of the developed system. 
 
-## 3. Logic of operation. A js file. Here is established how the blockchain system is going to operate. This is a top application that in fact is a chain code running over other chaincode (Composer).
+The Docker network is based in docker-composer.yaml files where every single participant of the network with their specific functions are described. This files. To deploy the Composer network three files are needed:  
+
+## 1. Architecture of the network. 
+
+A file with CTO extension where the structure of the database (blockchain) is described in terms of templates of the all participants of the system. A participant can be a user, an idustry, a comodity, a currency, etc. 
+
+## 2. Permissions for each participant. 
+
+A file with ACL extension where the permissions to access, read, write or erase values to the blockchain are specified.  Only participants that have certain characteristics  can be assigned a permission (i.e. commodities cannot be assigned). 
+
+## 3. Logic of operation. 
+
+A js file. Here is established how the blockchain system is going to operate. This is a top application that in fact is a chain code running over other chaincode (Composer).
 
 Related to the original 3 factories complex: the system takes every time a production update from a factory that change its current value of production X0 to X1. Since the equation for global regulation states Lambda = ½ (Update production 1 +  Update production 2 +  Update production 3) is a linear function of the updates, it is valid to update the productions sequentially. Then, when one factory changes its current production value, the new Labmda equals the half of that update. This is set in the file  logic. js.
 
@@ -100,9 +113,13 @@ After these all containers and images are eliminated and a clean start up can be
 
 ##3.2 Sequence of starting up the services 
 
-###3.2.1 Download the files. Since the network was already created, there is only need to deploy the system then to start it. So first the folder production-network should be downloaded and unzipped inside the fabric-tools folder. The final result after compiling the composer definition is a file with a .bna extension (business network archive).  This file has to be downloaded from the git repository and placed inside the produc-network folder. 
+###3.2.1 Download the files. 
 
-###3.2.2. Sequence to start the system. From inside the fabric-tools folder, open a terminal an run  ./startFabric.sh and then ./createComposerProfile.sh. If other Fabric networks were previously created , run ./teardownFabric.sh and  ./teardownAllDocker.sh. For the last command choose option 1 when asked. From inside the unzipped folder, open a terminal an execute composer runtime install --card PeerAdmin@production-network --businessNetworkName production-network then execute composer network start --card PeerAdmin@production-network --networkAdmin admin --networkAdminEnrollSecret adminpw --archiveFile production-network@0.1.11.bna
+Since the network was already created, there is only need to deploy the system then to start it. So first the folder production-network should be downloaded and unzipped inside the fabric-tools folder. The final result after compiling the composer definition is a file with a .bna extension (business network archive).  This file has to be downloaded from the git repository and placed inside the produc-network folder. 
+
+###3.2.2. Sequence to start the system. 
+
+From inside the fabric-tools folder, open a terminal an run  ./startFabric.sh and then ./createComposerProfile.sh. If other Fabric networks were previously created , run ./teardownFabric.sh and  ./teardownAllDocker.sh. For the last command choose option 1 when asked. From inside the unzipped folder, open a terminal an execute composer runtime install --card PeerAdmin@production-network --businessNetworkName production-network then execute composer network start --card PeerAdmin@production-network --networkAdmin admin --networkAdminEnrollSecret adminpw --archiveFile production-network@0.1.11.bna
 
 To include the admin@production-network.card in the directory of cards, the following command should be executed:
 composer card import --file admin@production-network.card
@@ -117,7 +134,9 @@ Finally, create the rest API by executing:
 
 Whe stablishing the REST API, the system will ask for a credential. Provide the admin@production-network.card with password (if needed) adminpw. At the end of the deploying, the REST API should be running. This terminal can not be closed or the REST API should stop. From a search engine the rest can be acceded at http://localhost:3000/explorer. If the host can be acceded by other computers (defined network), by replacing “localhost” with the ip address of the host, they can access the server and thus interact with it.
 
-#4. Definition of the blockchain database. The definition of the blockchain can be founded in the cto file. This system has:
+#4. Definition of the blockchain database. 
+
+The definition of the blockchain can be founded in the cto file. This system has:
 
 1.Producers, defined by the following json object: {  "$class": "org.production.auction.Producer",  "product": "X1",  "factory": "F1" }
 
