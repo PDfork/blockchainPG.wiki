@@ -1,6 +1,6 @@
 ## Setting up Chaincode Development Environment Using Hyperledger Fabric V1.0
 
- we present the procedure to start fabric environment in development mode. The dev mode can be used during chaincode development and testing. In production mode, chaincodes are started and managed by the fabric itself. Whereas, in development mode, we need to start the chaincode manually on a peer. To start a development environment, we need to perform the following seven tasks:
+ To start a development environment, we need to perform the following seven tasks:
 1. Create genesis block for the orderer. 
 2. Start the orderer. 
 3. Start the peer. 
@@ -8,17 +8,17 @@
 5. Join the peer to created channel. 
 6. Compile the chaincode and start executing. 
 7. Install and Instantiate the chaincode on the peer and invoke the chaincode
-### Note: Run all commands for above tasks from $GOPATH/src/github.com/hyperledger/fabric/ unless specified otherwise.
+## Note: Run all commands for above tasks from $GOPATH/src/github.com/hyperledger/fabric/
 First : Install prerequisites
 Before we begin, if you haven’t already done so, you may wish to check that you have all the Prerequisites installed on the platform(s) on which you’ll be developing blockchain applications and/or operating Hyperledger Fabric.
 
 ### Git clone: https://github.com/PDfork/blockchainPG/blob/master/hyperledger/Local Optim.tar.gz
-unzip the file in a directory in your choice
+unzip the file in a directory .
 ### Start the network
 We want to go through the commands manually in order to expose the syntax and functionality of each call.
 ## Step1:
 Open a Terminal: 
-navigate where the folder local Optim ist and run the following command:
+run the following command:
 
 ##docker-compose -f docker-compose-cli.yaml up -d
 ## Environment variables
