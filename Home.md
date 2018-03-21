@@ -4,8 +4,8 @@
 
 ## [[2 General Strategy]]
 1) Architecture of the System
-2) Optimization Schemes
-3) The Update Procedure of the Variables
+2) Optimization Scheme
+
 
 
 ## [[3 Ethereum]]
