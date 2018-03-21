@@ -1,9 +1,8 @@
 # Ethereum
-In simple words, Ethereum is an open software platform based on blockchain technology that enables developers to build and deploy decentralized applications.
+In simple words, [Ethereum](https://www.ethereum.org/) is an open software platform based on blockchain technology that enables developers to build and deploy decentralized applications.
 
 ## 1) Explanation of the used Frameworks and Applications
 ![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/NetworkStructure.svg)
-## What is [Ethereum](https://www.ethereum.org/)?
 
 ## **What is a smart contract?**
 [Smart contract](https://blockgeeks.com/guides/smart-contracts/) is just a phrase used to describe computer code that can facilitate the exchange of money, content, property, shares or anything of value. When running on the blockchain a smart contract becomes like a self-operating computer program that automatically is  executed when specific conditions are met. Since smart contracts are stored on the blockchain they run exactly as programmed without any possibility of censorship, downtime, fraud or third party interference.
