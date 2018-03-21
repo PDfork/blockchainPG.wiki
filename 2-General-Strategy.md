@@ -17,7 +17,7 @@ If we consider a chemical plant site with multiple factories, a coordinator is n
    - Getting the transfer prize from the coordinator
    - Calculation of the new states
    - Sending the new states to the coordinator
-3.(optional) Check convergence or termination criterion
+3. (optional) Check convergence or termination criterion
    - Go on if not met
    - Otherwise, end optimization
 4. Update by the coordinator
