@@ -17,12 +17,11 @@ If we consider a chemical plant site with multiple factories, a coordinator is n
    - Getting the transfer prize from the coordinator
    - Calculation of the new states
    - Sending the new states to the coordinator
-3. Check convergence or termination criterion
+3.(optional) Check convergence or termination criterion
    - Go on if not met
    - Otherwise, end optimization
 4. Update by the coordinator
    - Check if all states are updated
    - If yes, compute the new transfer prize and proceed with a new iteration (go back to step 2)
 
-## 3) The Update Procedure of the Variables
 ![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/UpdateProcedure.png)
