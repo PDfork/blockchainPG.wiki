@@ -21,6 +21,7 @@ Ubuntu 16.04
 Some Computation Power
 Internet Access
 ### Installation of Solidity and Geth
+...
 ### Install packages
 * `sudo apt-get -y update && sudo apt-get -y upgrade`
 * `sudo apt-get -y install git curl npm nodejs`
