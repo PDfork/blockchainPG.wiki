@@ -12,6 +12,7 @@ In simple words, [Ethereum](https://www.ethereum.org/) is an open software platf
 ## What is a private testnet?
 Sometimes you might not want to connect to the live public network; instead you can choose to create your own private testnet. This is very useful if you don't need to test public contracts and want just to try- or develop on the technology. Since you are the only member of your private network you are responsible for finding all blocks, validating all transactions and executing all smart contracts. This makes development cheaper and easier as you have the ability to flexible control the inclusion of transactions in your own personal blockchain.
 ## Some explanation of nodejs, truffle, TestRPC
+...
 
 
 ## 2) Technical Requirements
