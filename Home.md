@@ -12,8 +12,8 @@
 1) Explanation of the used Frameworks and Applications
 2) Technical Requirements
    - General Requirements  
-   - Installation of Solidity, Puppeth and Geth  
-   - Installation of NodeJS, Truffle and TestRPC  
+   - Installation of NodeJS
+   - Installation of Solidity and Geth  
 3) How to create a Network
    - Genesis File Creation  
    - Node, Account and Network Creation
