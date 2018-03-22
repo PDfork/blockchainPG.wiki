@@ -148,4 +148,7 @@ The definition of the blockchain can be founded in the cto file. This system has
 
 Whenever a participant updates its production they have to specify to which optimization he wants to interact. In this case the only optimization network is opt1.  
 
-After After updating the production, the system computes a new value for lambda which is made public so other users of the network can access to it to compute their local optima
+After After updating the production, the system computes a new value for lambda which is made public so other users of the network can access to it to compute their local optima.
+
+Finally, through Python scripts each machine can locally interact with the database to read or write back
+data so to implement the local optimization for each participant. The files are executed asynchronously.
