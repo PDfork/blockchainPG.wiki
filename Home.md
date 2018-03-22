@@ -14,9 +14,10 @@
    - General Requirements  
    - Installation of NodeJS
    - Installation of Solidity and Geth  
-3) How to create a Network
+3) Network Creation
+   - Account Creation
    - Genesis File Creation  
-   - Node, Account and Network Creation
+   - Node Creation
 4) Web Application with Truffle
    - Deploying a Smart Contract  
    - Programming the Web Interface  
