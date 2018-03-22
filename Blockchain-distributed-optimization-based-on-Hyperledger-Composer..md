@@ -1,6 +1,6 @@
 # 1.Introduction. 
 
-Hyperledger is the open blockchain system created and backed by the Linux Foundation. The version used to develop the current soultion is the Hyperledger Composer.
+Hyperledger is the open blockchain system created by the Linux Foundation. The version employed to develop the current solution is the Hyperledger Composer.
 
 ## 1.1. Description of Hyperledger Composer. 
 
