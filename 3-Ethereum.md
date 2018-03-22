@@ -19,9 +19,9 @@ Typically, if one wants to trade assets using the Ethereum blockchain it is nece
 
 ## 2) Technical Requirements
 ### General Requirements
-Ubuntu 16.04
-A sufficiently powerful computer
-Internet Access
+* Ubuntu 16.04
+* A sufficiently powerful computer
+* Internet Access
 ### Install NodeJS
 * `sudo apt-get -y update && sudo apt-get -y upgrade`
 * `sudo apt-get -y install git curl npm nodejs`
