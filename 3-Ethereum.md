@@ -19,9 +19,9 @@ Typically, if one wants to trade assets using the Ethereum blockchain it is nece
 
 ## 2) Technical Requirements
 ### General Requirements
-* Ubuntu 16.04
+* [Ubuntu 16.04](https://www.ubuntu.com/download/desktop)
 * A sufficiently powerful computer
-* Internet Access
+* Internet access
 ### Install NodeJS
 * `sudo apt-get -y update && sudo apt-get -y upgrade`
 * `sudo apt-get -y install git curl npm nodejs`
@@ -41,19 +41,20 @@ Typically, if one wants to trade assets using the Ethereum blockchain it is nece
 * `geth --datadir {node#} init {testnet}.json`
 Following flags could be added:` --networkid #` for specifying the network ID, `--port # `for specifying the port, `--nodiscover` disables automatic adding, `--maxpeers #` to limit the number of peers,` --rpc` enables the RPC interface and `--rpcport #` specifies the RPC port.
 Note that the RPC flag is important for connecting to the web interface!
-7. Once the nodes are initialized, one can start the servers with several commands:
-* `geth [flags]`: Starts the Geth server and displays informations.
-* `geth [flags] console`: Starts the server with a javascript console, informations will be displayed inbetween the commands.
+7. Once the nodes are initialized the servers can be started:
+* `geth [flags]`: Starts the Geth server and displays information.
+* `geth [flags] console`: Starts the server with a Javascript console, information will be displayed in between the commands.
 * `geth [flags] attach ipc:{node#}/geth.ipc`: Attaches a console to an already running server.
-8. Play around and test your network!
+
 ### Installation of Truffle and TestRPC
 Truffle Installation [here](http://www.techtonet.com/how-to-install-and-execute-truffle-on-an-ubuntu-16-04/) 
-### How to update nodeJS to the latest version?
-latest versions [here](https://askubuntu.com/questions/426750/how-can-i-update-my-nodejs-to-the-latest-version)
+### Updating NodeJS to the latest version?
+Get the latest version [here](https://askubuntu.com/questions/426750/how-can-i-update-my-nodejs-to-the-latest-version)
 ## 3) Ready-To-Use Examples
 ### Auxiliary Scripts
-* initializing and setting up the network by using two **init** and **start** shell scripts
-* Use the `bash` command to execute them.
+* Initialize and set up the network by using the two **init** and **start** shell scripts:
+* `bash init.sh`
+* `bash start.sh`
 ### SumWebApp
 **Step by step**:
 1. Download with wget https://github.com/PDfork/blockchainPG/blob/master/Ethereum/SumWebApp/Summation.tar.gz and unzip the Summation.tar.gz with tar -zxvf Summation.tar.gz
