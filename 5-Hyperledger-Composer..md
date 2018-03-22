@@ -4,11 +4,11 @@ Hyperledger is the open blockchain system created by the Linux Foundation. The v
 
 ## 1.1. Description of Hyperledger Composer. 
 
-Hypeledger had till November 2017 7seven versions of the platform. Every version is intended to solve an specific scope of the potential solutions a blockchain system can offer. Hyperledger Fabric is the version created to serve as a base for development of industrial and trading solutions. IBM, a supporter and developer of the system, created a version over the Hypeledger Fabric called Composer which is intended to make easy and fast the deployment of blockchain systems. The main advantage of the Composer is to provide a REST API that can be interacted by http commands such as POST or GET with json objects. This permits to expand the options to interact with the blockchain such as mobile and web applications.
+Hypeledger had till November 2017 7 seven versions of the platform. Every version is intended to solve an specific scope of the potential solutions a blockchain system can offer. Hyperledger Fabric is the version created to serve as a base for development of industrial and trading solutions. IBM, a supporter and developer of the system, created a version over the Hypeledger Fabric called Composer which is intended to make easy and fast the deployment of blockchain systems. The main advantage of the Composer is to provide a REST API that can be interacted by http commands such as POST or GET with json objects. This permits to expand the options to interact with the blockchain such as mobile and web applications.
 
 ## 1.2. Structure of Hyperledger Composer. 
 
-Hyperledger Composer is installed over a Hyperledger Fabric network. This means that from the point of view of Fabric, Composer is a chain code (a piece of software routine installed over the Fabric Network).  Also, Hyperledger Fabric is installed over a Docker Network, which in turns means for Docker, Hypeledger Fabric is just a running service or application. Docker is a network of interconnected “containers”. A container is a piece of  software installed over the kernel of the Host OS  that allows to install and run applications without interfering or depending on it. A container can be understood as a Virtual Machine of small size. Also a fundamental concept of containers are the images. An image is a template that defines the functions and thus the behaviour of the container. These images can be downloaded from the open repository or they can be constructed to meet specific needs. 
+Hyperledger Composer is installed over a Hyperledger Fabric network instance. This means that from the point of view of Fabric, Composer is a chain code (a piece of software routine installed over the Fabric Network).  Also, Hyperledger Fabric is installed over a Docker Network, which in turns means for Docker, Hypeledger Fabric is just a running service or application. Docker is a network of interconnected “containers”. A container is a piece of  software installed over the kernel of the Host OS  that allows to install and run applications without interfering or depending on it. A container can be understood as a Virtual Machine of small size. Also a fundamental concept of containers are the images. An image is a template that defines the functions and thus the behaviour of the container. These images can be downloaded from the open repository or they can be constructed to meet specific needs. 
 
 # 2. Description of the developed system. 
 
@@ -16,7 +16,7 @@ The Docker network is based in docker-composer.yaml files where every single par
 
 ## 1. Architecture of the network. 
 
-A file with CTO extension where the structure of the database (blockchain) is described in terms of templates of the all participants of the system. A participant can be a user, an idustry, a comodity, a currency, etc. 
+A file with CTO extension where the structure of the database (blockchain) is described in terms of templates of the all participants of the system. A participant can be a user, an industry, a commodity, a currency, etc. 
 
 ## 2. Permissions for each participant. 
 
@@ -132,7 +132,7 @@ Finally, create the rest API by executing:
 
 • composer-rest-server
 
-Whe stablishing the REST API, the system will ask for a credential. Provide the admin@production-network.card with password (if needed) adminpw. At the end of the deploying, the REST API should be running. This terminal can not be closed or the REST API should stop. From a search engine the rest can be acceded at http://localhost:3000/explorer. If the host can be acceded by other computers (defined network), by replacing “localhost” with the ip address of the host, they can access the server and thus interact with it.
+By launching the REST API, the system will ask for a credential. Provide the admin@production-network.card with password (if needed) adminpw. At the end of the deploying, the REST API should be running. This terminal can not be closed or the REST API should stop. From a search engine the rest can be acceded at http://localhost:3000/explorer. If the host can be acceded by other computers (defined network), by replacing “localhost” with the ip address of the host, they can access the server and thus interact with it.
 
 # 4. Definition of the blockchain database. 
 
