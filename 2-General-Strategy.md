@@ -12,6 +12,8 @@ If we consider a chemical plant site with multiple factories, a coordinator is n
 [IMAGE HERE?]
 
 ## 2) Optimization Scheme
+In the implemented scheme not the real optimization problems are solved but the analytical solutions of the problems are computed (see figure below). This fulfills the purpose of keeping the focus on the realization of the general coordination and keeping the project overseeable.
+The following optimization scheme is implemented in the obtained solutions:
 1. Initialization of the shared resources and the transfer prize  
 2. Local optimization of the subsystems  
    - Getting the transfer prize from the coordinator
