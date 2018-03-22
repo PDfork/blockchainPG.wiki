@@ -122,7 +122,7 @@ Note that the RPC flag is important for connecting to the web interface!
 
 ## 5) Ready-To-Use Examples
 ### Auxiliary Scripts
-* Initialize and set up the network by using the two **init** and **start** shell scripts. These scripts can be executed by typing:
+* Initialize and set up a network with 3 nodes by using the two **init** and **start** shell scripts. These scripts can be executed by typing:
 * `bash init.sh`
 * `bash start.sh`
 ### SumWebApp
@@ -134,7 +134,17 @@ Note that the RPC flag is important for connecting to the web interface!
 5. Now you can access the webinterface at http://localhost:8080
 
 ### The Closed Loop of Distributed Optimization
-sth here
+This examples is the final result of the realization of the distributed optimization in Ethereum.
+It can be downloaded here (add a link).
 
+1. Create a network with 3 nodes as explained above and start it up using the **start.sh** script. 3 consoles will open.
+2. Enter the passwords defined for the nodes (alternatively: What about the password script?)
+3. Open a terminal in the Node1 folder and type `truffle deploy`. The smart contracts will be compiled and written onto the blockchain.
+4. Open 3 terminals in the Node# folders and type `npm run dev` in each of them. Now the HTML-Interfaces will be accessible.
+5. Open a webbrowser and open the following webpages:
+`http://localhost:8080`
+`http://localhost:8081`
+`http://localhost:8082`
+6. Now the system is fully functional and can be used.
 
 
