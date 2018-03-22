@@ -22,11 +22,11 @@ Typically, if one wants to trade assets using the Ethereum blockchain it is nece
 * [Ubuntu 16.04](https://www.ubuntu.com/download/desktop)
 * A sufficiently powerful computer
 * Internet access
-### Install NodeJS
+### Installation of NodeJS
 * `sudo apt-get -y update && sudo apt-get -y upgrade`
 * `sudo apt-get -y install git curl npm nodejs`
 Update to the latest version [here](https://askubuntu.com/questions/426750/how-can-i-update-my-nodejs-to-the-latest-version)
-### Installaion of Solidity and Geth
+### Installation of Solidity and Geth
 1. Install necessary packages:
 * `sudo apt-get install software-properties-common`
 * `sudo add-apt-repository -y ppa:ethereum/ethereum`
