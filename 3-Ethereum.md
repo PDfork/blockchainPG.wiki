@@ -148,3 +148,8 @@ http://localhost:8082
 6. Now the system is fully functional and can be used.
 
 
+6) Troubleshooting
+1. Issue: Block exceeds Gas Limit
+....
+2. Issue: 
+
