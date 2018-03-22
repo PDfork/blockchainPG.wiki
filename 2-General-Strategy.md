@@ -24,4 +24,4 @@ If we consider a chemical plant site with multiple factories, a coordinator is n
    - Check if all states are updated
    - If yes, compute the new transfer prize and proceed with a new iteration (go back to step 2)
 
-![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/UpdateProcedure.png)
+![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/NetworkStructure.svg)
