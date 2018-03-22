@@ -142,9 +142,9 @@ It can be downloaded here (add a link).
 3. Open a terminal in the Node1 folder and type `truffle deploy`. The smart contracts will be compiled and written onto the blockchain.
 4. Open 3 terminals in the Node# folders and type `npm run dev` in each of them. Now the HTML-Interfaces will be accessible.
 5. Open a webbrowser and open the following webpages:
-`http://localhost:8080`
-`http://localhost:8081`
-`http://localhost:8082`
+http://localhost:8080
+http://localhost:8081
+http://localhost:8082
 6. Now the system is fully functional and can be used.
 
 
