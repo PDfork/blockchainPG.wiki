@@ -1,5 +1,6 @@
 # Ethereum
 In simple words, [Ethereum](https://www.ethereum.org/) is an open software platform based on blockchain technology that enables developers to build and deploy decentralized applications.
+In this chapter, the explanation will be given on how to realize the optimization scheme explained in [2-General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Ethereum technology in a developmental environment.
 
 ## 1) Explanation of the used Frameworks and Applications
 
