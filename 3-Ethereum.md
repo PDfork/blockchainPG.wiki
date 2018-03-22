@@ -25,12 +25,19 @@ Typically, if one wants to trade assets using the Ethereum blockchain it is nece
 ### Install NodeJS
 * `sudo apt-get -y update && sudo apt-get -y upgrade`
 * `sudo apt-get -y install git curl npm nodejs`
+Update to the latest version [here](https://askubuntu.com/questions/426750/how-can-i-update-my-nodejs-to-the-latest-version)
 ### Install Geth
 1. Install necessary packages:
 * `sudo apt-get install software-properties-common`
 * `sudo add-apt-repository -y ppa:ethereum/ethereum`
 * `sudo apt-get update`
 * `sudo apt-get install ethereum solc`
+
+### Installation of Truffle and TestRPC
+Truffle Installation [here](http://www.techtonet.com/how-to-install-and-execute-truffle-on-an-ubuntu-16-04/) 
+
+## 4) How to create a Network
+### Node and Account Creation
 2. Choose a folder to set up your network and nodes, in the following denoted as `{gethdir} `
 3. Make some node folders `{node#}` before configuring the network 
 4. Add accounts to the nodes by executing following command line in `{gethdir}`:
@@ -46,33 +53,24 @@ Note that the RPC flag is important for connecting to the web interface!
 * `geth [flags] console`: Starts the server with a Javascript console, information will be displayed in between the commands.
 * `geth [flags] attach ipc:{node#}/geth.ipc`: Attaches a console to an already running server.
 
-### Installation of Truffle and TestRPC
-Truffle Installation [here](http://www.techtonet.com/how-to-install-and-execute-truffle-on-an-ubuntu-16-04/) 
-### Updating NodeJS to the latest version?
-Get the latest version [here](https://askubuntu.com/questions/426750/how-can-i-update-my-nodejs-to-the-latest-version)
-## 3) Ready-To-Use Examples
-### Auxiliary Scripts
-* Initialize and set up the network by using the two **init** and **start** shell scripts:
-* `bash init.sh`
-* `bash start.sh`
-### SumWebApp
-**Step by step**:
-1. Download with wget https://github.com/PDfork/blockchainPG/blob/master/Ethereum/SumWebApp/Summation.tar.gz and unzip the Summation.tar.gz with tar -zxvf Summation.tar.gz
-2. Run first the development network of truffle with `truffle develop` inside of the Summation folder.
-3. Run in another terminal the web server with `npm run dev` also inside of the Summation folder.
-4. Deploy the contracts by typing in the development terminal of truffle `deploy`
-5. Now you can access the webinterface at http://localhost:8080
 
-### The Closed Loop of Distributed Optimization
-sth here
+Create the following directory structure and enter the EthereumTestNet directory.
+EthereumTestNet
+|-- node1
+|-- node2
+|-- node3
+
+Create two accounts on different nodes. Passwords are not necessary for a local network.
+$ geth --datadir node1 account new
+$ geth --datadir node2 account new
+$ geth --datadir node3 account new
+
+geth will print out the address for each user, which is like an identifier. 
 
 
-
-## 4) How to create a Network
 ### Genesis File Creation
-Puppeth Tutorial here
-
-Create a new blockchain genesis file with puppeth. This specifies the first block of the new blockchain, as well as gives the users some ether to start with.
+The genesis block is the start of the blockchain and the genesis.json is the file that defines it. It is like the “settings” of the blockchain. For example, the chain configuration, level of difficulty to mine blocks, etc.
+Here, a new genesis file is created with puppeth.
 
 $ puppeth
 Please specify a network name to administer (no spaces, please)
@@ -134,24 +132,28 @@ What would you like to do? (default = stats)
 ### Network Creation using Truffle
 sth here
 
-### Node and Account Creation
-sth here
-
-Create the following directory structure and enter the EthereumTestNet directory.
-EthereumTestNet
-|-- node1
-|-- node2
-|-- node3
-
-Create two accounts on different nodes. Passwords are not necessary for a local network.
-$ geth --datadir node1 account new
-$ geth --datadir node2 account new
-$ geth --datadir node3 account new
-
-geth will print out the address for each user, which is like an identifier. 
-
 ## 5) How to Deploy a new SmartContract
 (maybe:) General Structure of smart contracts
 while files need to be changed in the truffle folder structure
 
 ***
+
+
+## 3) Ready-To-Use Examples
+### Auxiliary Scripts
+* Initialize and set up the network by using the two **init** and **start** shell scripts:
+* `bash init.sh`
+* `bash start.sh`
+### SumWebApp
+**Step by step**:
+1. Download with wget https://github.com/PDfork/blockchainPG/blob/master/Ethereum/SumWebApp/Summation.tar.gz and unzip the Summation.tar.gz with tar -zxvf Summation.tar.gz
+2. Run first the development network of truffle with `truffle develop` inside of the Summation folder.
+3. Run in another terminal the web server with `npm run dev` also inside of the Summation folder.
+4. Deploy the contracts by typing in the development terminal of truffle `deploy`
+5. Now you can access the webinterface at http://localhost:8080
+
+### The Closed Loop of Distributed Optimization
+sth here
+
+
+
