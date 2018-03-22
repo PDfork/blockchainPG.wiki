@@ -1,7 +1,7 @@
 # Ethereum
 In simple words, [Ethereum](https://www.ethereum.org/) is an open software platform based on blockchain technology that enables developers to build and deploy decentralized applications.
 
-In this chapter, the explanation will be given on how to realize the optimization scheme explained in [2-General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Ethereum technology in a developmental environment.
+In this chapter, the explanation will be given on how to realize the optimization scheme explained in [2- General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Ethereum technology in a developmental environment.
 
 ## 1) Explanation of the used Frameworks and Applications
 
@@ -12,8 +12,8 @@ In this chapter, the explanation will be given on how to realize the optimizatio
 2. If a triggering event like an expiration date or strike price is hit the contract executes itself according to the coded terms.
 3. Regulators can use the blockchain to understand the activity in the market while the privacy of individual participants is ensured.
 ## What is a private testnet?
-Sometimes you might not want to connect to the live public network; instead you can choose to create your own private testnet. This is very useful if you don't need to test public contracts and want just to try- or develop on the technology. Since you are the only member of your private network you are responsible for finding all blocks, validating all transactions and executing all smart contracts. This makes development cheaper and easier as you have the ability to flexible control the inclusion of transactions in your own personal blockchain.
-## Some explanation of nodejs, truffle, TestRPC
+Typically, if one wants to trade assets using the Ethereum blockchain it is necessary to connect to the global Ethereum network. Since the nature of this project is purely developmental it is crucial to create an own private network which is independent of any outer influence. This is very useful if it is not needed to use public smart contracts and the main focus is to develop an own project on the technology. Since you are the only member of your private network you are responsible for finding all blocks, validating all transactions and executing all smart contracts. This makes development cheaper and easier as you have the ability to flexible control the inclusion of transactions in your own personal blockchain.
+## Some explanation of Nodejs, Truffle, TestRPC
 ...
 
 
