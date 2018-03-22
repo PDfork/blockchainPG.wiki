@@ -26,7 +26,7 @@ Typically, if one wants to trade assets using the Ethereum blockchain it is nece
 * `sudo apt-get -y update && sudo apt-get -y upgrade`
 * `sudo apt-get -y install git curl npm nodejs`
 Update to the latest version [here](https://askubuntu.com/questions/426750/how-can-i-update-my-nodejs-to-the-latest-version)
-### Install Geth
+### Installaion of Solidity and Geth
 1. Install necessary packages:
 * `sudo apt-get install software-properties-common`
 * `sudo add-apt-repository -y ppa:ethereum/ethereum`
@@ -36,41 +36,16 @@ Update to the latest version [here](https://askubuntu.com/questions/426750/how-c
 ### Installation of Truffle and TestRPC
 Truffle Installation [here](http://www.techtonet.com/how-to-install-and-execute-truffle-on-an-ubuntu-16-04/) 
 
-## 4) How to create a Network
-### Node and Account Creation
-2. Choose a folder to set up your network and nodes, in the following denoted as `{gethdir} `
-3. Make some node folders `{node#}` before configuring the network 
-4. Add accounts to the nodes by executing following command line in `{gethdir}`:
+## 3) Network Creation
+### Account Creation
+1. Choose a folder to set up your network and nodes, in the following denoted as `{gethdir} `
+2. Make the desired amount of node folders `{node#}` before configuring the network 
+3. Add accounts to the nodes by executing following command line in `{gethdir}`:
 `geth --datadir {node#} account new`
-5. Configure your network with Puppeth (comes with Geth >= 1.6)
-* Referring to: https://modalduality.org/posts/puppeth/
-6. Init your nodes with your` {testnet}.json` by typing foreach node:
-* `geth --datadir {node#} init {testnet}.json`
-Following flags could be added:` --networkid #` for specifying the network ID, `--port # `for specifying the port, `--nodiscover` disables automatic adding, `--maxpeers #` to limit the number of peers,` --rpc` enables the RPC interface and `--rpcport #` specifies the RPC port.
-Note that the RPC flag is important for connecting to the web interface!
-7. Once the nodes are initialized the servers can be started:
-* `geth [flags]`: Starts the Geth server and displays information.
-* `geth [flags] console`: Starts the server with a Javascript console, information will be displayed in between the commands.
-* `geth [flags] attach ipc:{node#}/geth.ipc`: Attaches a console to an already running server.
-
-
-Create the following directory structure and enter the EthereumTestNet directory.
-EthereumTestNet
-|-- node1
-|-- node2
-|-- node3
-
-Create two accounts on different nodes. Passwords are not necessary for a local network.
-$ geth --datadir node1 account new
-$ geth --datadir node2 account new
-$ geth --datadir node3 account new
-
-geth will print out the address for each user, which is like an identifier. 
-
 
 ### Genesis File Creation
 The genesis block is the start of the blockchain and the genesis.json is the file that defines it. It is like the “settings” of the blockchain. For example, the chain configuration, level of difficulty to mine blocks, etc.
-Here, a new genesis file is created with puppeth.
+Here, a new genesis file is created with puppeth (which comes automatically with Geth1.6):
 
 $ puppeth
 Please specify a network name to administer (no spaces, please)
@@ -128,20 +103,26 @@ What would you like to do? (default = stats)
 4. Deploy network components
 > <CTRL-C>
 
+### Node Creation
+1. Init your nodes with your` {testnet}.json` by typing for each node:
+* `geth --datadir {node#} init {testnet}.json`
+Following flags should be added:` --networkid #` for specifying the network ID, `--port # `for specifying the port, `--nodiscover` disables automatic adding, `--maxpeers #` to limit the number of peers,` --rpc` enables the RPC interface and `--rpcport #` specifies the RPC port.
+Note that the RPC flag is important for connecting to the web interface!
+2. (optional) Check if the system is functional by trying to run it:
+* `geth [flags]`: Starts the Geth server and displays information.
+* `geth [flags] console`: Starts the server with a Javascript console, information will be displayed in between the commands.
+* `geth [flags] attach ipc:{node#}/geth.ipc`: Attaches a console to an already running server.
 
-### Network Creation using Truffle
-sth here
-
-## 5) How to Deploy a new SmartContract
-(maybe:) General Structure of smart contracts
-while files need to be changed in the truffle folder structure
-
-***
+## 4) Web Application with Truffle
+### Deploying a smart contract
+### Programming the Webinterface
+### Running the Application
 
 
-## 3) Ready-To-Use Examples
+
+## 5) Ready-To-Use Examples
 ### Auxiliary Scripts
-* Initialize and set up the network by using the two **init** and **start** shell scripts:
+* Initialize and set up the network by using the two **init** and **start** shell scripts. These scripts can be executed by typing:
 * `bash init.sh`
 * `bash start.sh`
 ### SumWebApp
