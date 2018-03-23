@@ -12,7 +12,9 @@ The following are prerequisites for installing the required development tools:
     git: 2.9.x or higher
     Python: 2.7.x
     Go 1.9+ installation
-    A code editor of your choice, we recommend VSCode.
+    A code editor of your choice, we recommend VSCode
+
+[Short introduction about Docker](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Docker.md)
     
 ### One: Curl
 
