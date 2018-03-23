@@ -66,7 +66,7 @@ $ sudo apt update
 
 $ sudo apt-get install golang-1.9-go
 
-# This will give you the latest version of go
+This will give you the latest version of go
 $ snap install --classic go
 ```
 
