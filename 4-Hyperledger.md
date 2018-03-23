@@ -104,14 +104,15 @@ $ npm -v
 5. Join the peer to created channel. 
 6. Compile the chaincode and start executing. 
 7. Install and Instantiate the chaincode on the peer and invoke the chaincode
-## Note: Run all commands for above tasks from $GOPATH/src/github.com/hyperledger/fabric/
+## Note: Run all commands for above tasks from 
+`$GOPATH/src/github.com/hyperledger/fabric/`
 First : Install prerequisites
 Before we begin, if you haven’t already done so, you may wish to check that you have all the Prerequisites installed on the platform(s) on which you’ll be developing blockchain applications and/or operating Hyperledger Fabric.
 [Download here](https://github.com/PDfork/blockchainPG/raw/master/Hyperledger/Local%20Optim.tar.gz)
 unzip the file in a directory .
 ### Start the network
 We want to go through the commands manually in order to expose the syntax and functionality of each call.
-## Step1:
+### Step1:
 Open a Terminal: 
 run the following command:
 
@@ -129,13 +130,13 @@ run the following commands:
 ##CORE_PEER_LOCALMSPID="Org1MSP"
 
 ##CORE_PEER_TLS_ROOTCERT_FILE=/opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt
-## Step3
+###  Step3
 ## Create & Join Channel
 We will enter the CLI container using the docker exec command
 
 Run the following commands:
 
-##docker exec -it cli bash
+`docker exec -it cli bash`
 
 If successful you should see the following
 
@@ -150,7 +151,7 @@ root@0d78bb69300d:/opt/gopath/src/github.com/hyperledger/fabric/peer#
 
 Run the following commands:
 
-##export CHANNEL_NAME=ch1
+## export CHANNEL_NAME=ch1
 
 ##peer channel create -o orderer.example.com:7050 -c ch1 -f ./channel-artifacts/Channel.tx --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem
 
@@ -164,7 +165,7 @@ This command returns a genesis block - <ch1.block> - which we will use to join t
 
 Run the following commands:
 
- ##peer channel join -b mychannel.block
+ `peer channel join -b mychannel.block`
 
  You can make other peers join the channel as necessary by making appropriate changes in the four environment variables we used in the Environment variables section, above.
 ## Install & Instantiate Chaincode
@@ -172,7 +173,7 @@ Run the following commands:
 ## this installs the chaincode
 Run the following commands:
 
-##peer chaincode install -n mycc -v 1.0 -p github.com/chaincode/chain
+## peer chaincode install -n mycc -v 1.0 -p github.com/chaincode/chain
 
 ## Next
  instantiate the chaincode on the channel. This will initialize the chaincode on the channel, set the endorsement policy for the chaincode, and launch a chaincode container for the targeted peer. Take note of the -P argument. This is our policy where we specify the required level of endorsement for a transaction against this chaincode to be validated.
@@ -181,7 +182,7 @@ Run the following commands:
 
  Run the following commands:
 
-##peer chaincode instantiate -o orderer.example.com:7050 --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem -C $CHANNEL_NAME -n mycc -v 1.0 -c '{"Args":["init"]}' -P 
+ peer chaincode instantiate -o orderer.example.com:7050 --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem -C $CHANNEL_NAME -n mycc -v 1.0 -c '{"Args":["init"]}' -P 
 
 ## Now issue an invoke 
 - be sure to set the -C and -n flags appropriately
