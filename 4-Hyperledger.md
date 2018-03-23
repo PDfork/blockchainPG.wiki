@@ -15,7 +15,7 @@ Hyperledger is an open-source collaborative effort created to advance cross-indu
 
 ## One: Curl
 
-### Step 1：check which version is the latest
+### Step 1：Check which version is the latest
 [Official Website for curl](https://curl.haxx.se/download.html)
 ### Step 2: change the 7.52.1 into the latest version number
 $ wget https://curl.haxx.se/download/curl-7.52.1.tar.gz
@@ -34,7 +34,7 @@ $ sudo make install
 
 Official Website for Docker installed in Ubuntu
 
-### Step 2: check the version
+### Step 2: cCheck the version
 
 $ docker --version
 
@@ -42,7 +42,7 @@ $ docker-compose --version
 
 Three: Install Go
 
-### Step 1: install go
+### Step 1: Install go
 
 $ sudo add-apt-repository ppa:gophers/archive
 
@@ -53,13 +53,13 @@ $ sudo apt-get install golang-1.9-go
 # This will give you the latest version of go
 $ snap install --classic go
 
-### Step2: check the version
+### Step2: Check the version
 
 $ go version
 
 the newest is 1.9.2
 
-### Step 3: set the correct gopath
+### Step 3: Set the correct gopath
 
 $ sudo gedit ~/.profile
 
@@ -87,7 +87,7 @@ $ sudo apt-get install -y nodejs
 
 $ sudo apt-get install -y build-essential
 
-### Step 2: check the version
+### Step 2: Check the version
 
 $ node -v
 
@@ -115,10 +115,10 @@ We want to go through the commands manually in order to expose the syntax and fu
 Open a Terminal: 
 run the following command:
 
-##docker-compose -f docker-compose-cli.yaml up -d
+## docker-compose -f docker-compose-cli.yaml up -d
 ## Environment variables
 For the following CLI commands against peer0.org1.example.com to work, we need to preface our commands with the four environment variables given below. These variables for peer0.org1.example.com are baked into the CLI container, therefore we can operate without passing them. HOWEVER, if you want to send calls to other peers or the orderer, then you will need to provide these values accordingly. Inspect the docker-compose-base.yaml for the specific paths:
-## Step2 
+### Step2 
 ##  Environment variables for PEER0
 run the following commands:
 
