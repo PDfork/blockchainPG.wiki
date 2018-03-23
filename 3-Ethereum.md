@@ -81,10 +81,10 @@ Which accounts should be pre-funded? (advisable at least one)
 * > 0x(ENTER)
 
 Specify your chain/network ID if you want an explicit one (default = random)
-> (ENTER)
+> (>ENTER)
 
 Anything fun to embed into the genesis block? (max 32 bytes)
-> (ENTER)
+> (>ENTER)
 
 What would you like to do? (default = stats)
 1. Show network stats
@@ -94,7 +94,7 @@ What would you like to do? (default = stats)
 > 2
 
 Which file to save the genesis into? (default = EthereumTestNet.json)
-> (ENTER)
+> (>ENTER)
 
 What would you like to do? (default = stats)
 1. Show network stats
