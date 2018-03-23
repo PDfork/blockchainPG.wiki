@@ -7,20 +7,19 @@ Hyperledger is an open-source collaborative effort created to advance cross-indu
 
 - Docker Engine: Version 17.03 or higher
 - Docker-Compose: Version 1.8 or higher
+- Node: 8.9 or higher (note version 9 is not supported)
+- npm: v5.x
+- git: 2.9.x or higher
+- Python: 2.7.x
+- Go 1.9+ installation
+- A code editor of your choice, we recommend VSCode.
 
-##Node: 8.9 or higher (note version 9 is not supported)
-##npm: v5.x
-##git: 2.9.x or higher
-##Python: 2.7.x
-##Go 1.9+ installation
-## A code editor of your choice, we recommend VSCode.
+## One: Curl
+### Step 1：check which version is the latest
 
-One: Curl
-## Step 1：check which version is the latest
+[Official Website for curl](https://curl.haxx.se/download.html)
 
-Official Website for curl
-
-## Step 2: change the 7.52.1 into the latest version number
+### Step 2: change the 7.52.1 into the latest version number
 
 $ wget https://curl.haxx.se/download/curl-7.52.1.tar.gz
 
@@ -36,11 +35,11 @@ $ sudo make install
 
 ## Two: Docker-ce && Docker-Compose
 
-## Step 1: install Docker
+### Step 1: install Docker
 
 Official Website for Docker installed in Ubuntu
 
-## Step 2: check the version
+### Step 2: check the version
 
 $ docker --version
 
@@ -48,7 +47,7 @@ $ docker-compose --version
 
 Three: Install Go
 
-## Step 1: install go
+### Step 1: install go
 
 $ sudo add-apt-repository ppa:gophers/archive
 
@@ -59,13 +58,13 @@ $ sudo apt-get install golang-1.9-go
 # This will give you the latest version of go
 $ snap install --classic go
 
-## Step2: check the version
+### Step2: check the version
 
 $ go version
 
 the newest is 1.9.2
 
-## Step 3: set the correct gopath
+### Step 3: set the correct gopath
 
 $ sudo gedit ~/.profile
 
@@ -85,7 +84,7 @@ $ echo $PATH
 
 ## Four: Node.js Runtime and NPM
 
-## Step 1: install nodejs & npm
+### Step 1: install nodejs & npm
 
 $ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 
@@ -93,7 +92,7 @@ $ sudo apt-get install -y nodejs
 
 $ sudo apt-get install -y build-essential
 
-## Step 2: check the version
+### Step 2: check the version
 
 $ node -v
 
