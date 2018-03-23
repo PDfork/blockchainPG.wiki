@@ -27,7 +27,7 @@
    - SumWebApp  
    - The Closed Loop of Distributed Optimization  
 6) Troubleshooting
-## [[4 Hyperledger]]
+## [[4 Hyperledger Fabric]]
 1) Introduction to Hyperledger 
 2) Install prerequisites
    - Install cURL
