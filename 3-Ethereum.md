@@ -69,16 +69,16 @@ How many seconds should blocks take? (default = 15)
 Which accounts are allowed to seal? (mandatory at least one)
 
 (addresses from the account creation above, replace with your own)
-> 0x{ADDR1}
-> 0x{ADDR2}
-> 0x{ADDR3}
-> 0x<ENTER>
+* > 0x{ADDR1}
+* > 0x{ADDR2}
+* > 0x{ADDR3}
+* > 0x<ENTER>
 
 Which accounts should be pre-funded? (advisable at least one)
-> 0x{ADDR1}
-> 0x{ADDR2}
-> 0x{ADDR3}
-> 0x<ENTER>
+* > 0x{ADDR1}
+* > 0x{ADDR2}
+* > 0x{ADDR3}
+* > 0x<ENTER>
 
 Specify your chain/network ID if you want an explicit one (default = random)
 > <ENTER>
