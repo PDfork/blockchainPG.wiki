@@ -20,11 +20,11 @@ The following are prerequisites for installing the required development tools:
     
 ### One: Curl
 
-#### Step 1：check which version is the latest
+#### Step 1：Check which version is the latest
 
 [Official Website for curl](https://curl.haxx.se/download.html)
 
-#### Step 2: change the 7.52.1 into the latest version number 
+#### Step 2: Change the 7.52.1 into the latest version number 
 
 ```
 $ wget https://curl.haxx.se/download/curl-7.52.1.tar.gz
@@ -43,11 +43,11 @@ $ sudo make install
 
 ### Two: Docker-ce && Docker-Compose
 
-#### Step 1: install Docker
+#### Step 1: Install Docker
 
 [Official Website for Docker installed in Ubuntu](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#prerequisites)
 
-#### Step 2: check the version
+#### Step 2: Check the version
 
 ```
 $ docker --version
@@ -57,7 +57,7 @@ $ docker-compose --version
 
 ### Three: Install Go
 
-#### Step 1: install go
+#### Step 1: Install go
 
 ```
 $ sudo add-apt-repository ppa:gophers/archive
@@ -70,14 +70,14 @@ $ sudo apt-get install golang-1.9-go
 $ snap install --classic go
 ```
 
-#### Step2: check the version
+#### Step2: Check the version
 
 ```
 $ go version
 ```
 the newest is 1.9.2
 
-#### Step 3: set the correct gopath
+#### Step 3: Set the correct gopath
 
 ```
 $ sudo gedit ~/.profile
@@ -104,7 +104,7 @@ $ echo $PATH
 
 ### Four: Node.js Runtime and NPM
 
-#### Step 1: install nodejs & npm
+#### Step 1: Install nodejs & npm
 
 ```
 $ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
@@ -114,7 +114,7 @@ $ sudo apt-get install -y nodejs
 $ sudo apt-get install -y build-essential
 ```
 
-#### Step 2: check the version
+#### Step 2: Check the version
 
 ```
 $ node -v
@@ -123,7 +123,7 @@ $ npm -v
 ```
 
 
-## Setting up Chaincode Development Environment Using Hyperledger Fabric V1.0
+### Setting up Chaincode Development Environment Using Hyperledger Fabric V1.0
 
  To start a development environment, we need to perform the following seven tasks:
 1. Create genesis block for the orderer. 
@@ -133,7 +133,7 @@ $ npm -v
 5. Join the peer to created channel. 
 6. Compile the chaincode and start executing. 
 7. Install and Instantiate the chaincode on the peer and invoke the chaincode
-## Note: Run all commands for above tasks from 
+#### Note: Run all commands for above tasks from 
 `$GOPATH/src/github.com/hyperledger/fabric/`
 First : Install prerequisites
 Before we begin, if you haven’t already done so, you may wish to check that you have all the Prerequisites installed on the platform(s) on which you’ll be developing blockchain applications and/or operating Hyperledger Fabric.
