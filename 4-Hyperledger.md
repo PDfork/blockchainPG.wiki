@@ -7,8 +7,8 @@ Hyperledger is an open-source collaborative effort created to advance cross-indu
 - Docker Engine: [Here](https://docs.docker.com/install/linux/docker-ee/ubuntu/) Version 17.03 or higher
 - Docker-Compose:[Here](https://docs.docker.com/compose/install/) Version 1.8 or higher
 - Node:[Here](https://nodejs.org/en/download/) 8.9 or higher (note version 9 is not supported)
-- npm: v5.x 
-- git: 2.9.x or higher
+- npm: v5.x [Here] (https://github.com/npm/npm/releases) 
+- git: [Here](https://blog.github.com/2016-06-13-git-2-9-has-been-released/) 2.9.x or higher
 - Python: 2.7.x
 - Go 1.9+ installation
 - A code editor of your choice, we recommend VSCode.
