@@ -49,7 +49,7 @@ Here, a new genesis file is created with puppeth (which comes automatically with
 
 $ puppeth
 Please specify a network name to administer (no spaces, please)
-> EthereumTestNet
+> TestNet
 
 What would you like to do? (default = stats)
 1. Show network stats
@@ -93,7 +93,7 @@ What would you like to do? (default = stats)
 4. Deploy network components
 > 2
 
-Which file to save the genesis into? (default = EthereumTestNet.json)
+Which file to save the genesis into? (default = TestNet.json)
 > (>ENTER)
 
 What would you like to do? (default = stats)
@@ -104,8 +104,8 @@ What would you like to do? (default = stats)
 > (>CTRL-C)
 
 ### Node Creation
-1. Init your nodes with your` {testnet}.json` by typing for each node:
-* `geth --datadir {node#} init {testnet}.json`
+1. Init your nodes with your` {TestNet}.json` by typing for each node:
+* `geth --datadir {node#} init {TestNet}.json`
 Following flags should be added:` --networkid #` for specifying the network ID, `--port # `for specifying the port, `--nodiscover` disables automatic adding, `--maxpeers #` to limit the number of peers,` --rpc` enables the RPC interface and `--rpcport #` specifies the RPC port.
 Note that the RPC flag is important for connecting to the web interface!
 2. (optional) Check if the system is functional by trying to run it:
