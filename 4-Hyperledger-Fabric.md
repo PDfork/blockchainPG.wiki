@@ -3,7 +3,7 @@ Hyperledger is an open-source collaborative effort created to advance cross-indu
 
 In this chapter, the explanation will be given on how to realize the optimization scheme explained in [General Strate](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric technology in a developmental environment.
 
-### Prerequisite for Hyperledger blockchain
+### Prerequisite 
 The following are prerequisites for installing the required development tools:
 
     Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
@@ -145,7 +145,8 @@ We want to go through the commands manually in order to expose the syntax and fu
 Open a Terminal: 
 run the following command:
 
-###  docker-compose -f docker-compose-cli.yaml up -d
+  docker-compose -f docker-compose-cli.yaml up -d
+
 ### Environment variables
 For the following CLI commands against peer0.org1.example.com to work, we need to preface our commands with the four environment variables given below. These variables for peer0.org1.example.com are baked into the CLI container, therefore we can operate without passing them. HOWEVER, if you want to send calls to other peers or the orderer, then you will need to provide these values accordingly. Inspect the docker-compose-base.yaml for the specific paths:
 ### Step2 
@@ -182,7 +183,7 @@ root@0d78bb69300d:/opt/gopath/src/github.com/hyperledger/fabric/peer#
 
 Run the following commands:
 
-### export CHANNEL_NAME=ch1
+  export CHANNEL_NAME=ch1
 
 ##peer channel create -o orderer.example.com:7050 -c ch1 -f ./channel-artifacts/Channel.tx --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem
 
