@@ -7,8 +7,6 @@ If we consider a chemical plant site with multiple factories, a coordinator is n
    - Connected to the coordinator
    - Application for updating the states and receiving the transfer prize
 
-[IMAGE HERE?]
-
 ## 2) Optimization Scheme
 In the implemented scheme not the real optimization problems are solved but the analytical solutions of the problems are computed (see figure below). This fulfills the purpose of keeping the focus on the realization of the general coordination and keeping the project overseeable.
 The following optimization scheme is implemented in the obtained solutions:
@@ -22,6 +20,11 @@ The following optimization scheme is implemented in the obtained solutions:
    - Otherwise, end optimization
 4. Update by the coordinator
    - Check if all states are updated
-   - If yes, compute the new transfer prize and proceed with a new iteration (go back to step 2)
+   - If yes, compute the new transfer prize and increase the iteration (go back to step 2)
 
-![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/NetworkStructure.svg)
+## 3) Basic Example
+As a basic example for the implementation three factories were considered with one shared resource. The coordination algorithm consists of the price-update and the analytical solutions of each optimization problem of the factories. The whole structure can be seen in following figure:
+
+![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/NetworkStructureGeneral.svg)
+
+The implementations in Ethereum and Hyperledger are designed according to this structure. The installations of the ready-to-use examples are explained on the wiki-pages [[3 Ethereum]] and [[4 Hyperledger]].
