@@ -1,7 +1,7 @@
 # Ethereum
 In simple words, [Ethereum](https://www.ethereum.org/) is an open software platform based on blockchain technology that enables developers to build and deploy decentralized applications.
 
-In this chapter, the explanation will be given on how to realize the optimization scheme explained in [2- General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Ethereum technology in a developmental environment.
+In this chapter, the explanation will be given on how to realize the optimization scheme explained in [[2 General Strategy]](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Ethereum technology in a developmental environment.
 
 ## 1) Explanation of the used Frameworks and Applications
 
@@ -13,8 +13,8 @@ In this chapter, the explanation will be given on how to realize the optimizatio
 3. Regulators can use the blockchain to understand the activity in the market while the privacy of individual participants is ensured.
 ## What is a private testnet?
 Typically, if one wants to trade assets using the Ethereum blockchain it is necessary to connect to the global Ethereum network. Since the nature of this project is purely developmental it is crucial to create an own private network which is independent of any outer influence. This is very useful if it is not needed to use public smart contracts and if the main focus is to develop an own project on the technology. Since the creator of the private network is the only one accessing the network the creator is responsible of validating all transactions and doing all the computational work. This makes development cheaper and easier as the ability is given to flexibly and individually control the execution of transactions on the blockchain.
-## Some explanation of Nodejs, Truffle, TestRPC
-...
+## Why using Nodejs, Truffle, Puppeth and Geth?
+First of all we want to deploy a private test network with Ethereum and currently the best option is to use Go-Ethereum (geth). For deploying a network with geth a configuration file, called genesis file, in JSON format is needed which can be created easily with the Puppeth command-line interface wizard. If the network is running and some nodes are created, the smart contract needs to be deployed on the blockchain which is a tedious work if done manually. For that reason Truffle simplifies the process of deploying a contract. Also it delivers a structure to create easily a DApp or webinterface. The webpack of Truffle creates a structure for the project for almost automatically deploy the contract and run the webinterface with simple commands. With the webinterface Nodejs comes into play. It's a javascript runtime which contains open source libraries that are needed for the connection to the blockchain and the smart contract. With these tools the implementation of the basic example explained before gets easier. In the following section the specific steps to install everything are explained.
 
 
 ## 2) Technical Requirements
