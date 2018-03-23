@@ -13,11 +13,11 @@ Hyperledger is an open-source collaborative effort created to advance cross-indu
 - Go 1.9+ installation
 - A code editor of your choice, we recommend VSCode.
 
- One: Curl
+## One: Curl
 
-## Step 1：check which version is the latest
+### Step 1：check which version is the latest
 [Official Website for curl](https://curl.haxx.se/download.html)
-## Step 2: change the 7.52.1 into the latest version number
+### Step 2: change the 7.52.1 into the latest version number
 $ wget https://curl.haxx.se/download/curl-7.52.1.tar.gz
 $ tar -xvf curl-7.52.1.tar.gz
 $ cd curl-7*
