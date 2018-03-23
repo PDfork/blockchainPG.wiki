@@ -101,7 +101,7 @@ What would you like to do? (default = stats)
 2. Save existing genesis
 3. Track new remote server
 4. Deploy network components
-> <CTRL-C>
+> (>CTRL-C)
 
 ### Node Creation
 1. Init your nodes with your` {testnet}.json` by typing for each node:
