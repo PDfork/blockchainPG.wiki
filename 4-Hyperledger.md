@@ -1,7 +1,7 @@
 ## Hyperledger
 Hyperledger is an open-source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chain, manufacturing and technology. These 185+ members and 8 ongoing projects, including [Hyperledger Fabric](https://www.hyperledger.org/projects) and [Hyperledger Composer](https://www.hyperledger.org/projects/composer), work in concert to create an open, standardized and enterprise-grade distributed ledger framework and code base.
 
-# Prerequisite for Hyperledger blockchain
+### Prerequisite for Hyperledger blockchain
 The following are prerequisites for installing the required development tools:
 
     Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
