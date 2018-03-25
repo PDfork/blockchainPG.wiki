@@ -144,9 +144,9 @@ We want to go through the commands manually in order to expose the syntax and fu
 ### Step1:
 Open a Terminal: 
 run the following command:
-
-  docker-compose -f docker-compose-cli.yaml up -d
-
+```
+docker-compose -f docker-compose-cli.yaml up -d
+```
 ### Environment variables
 For the following CLI commands against peer0.org1.example.com to work, we need to preface our commands with the four environment variables given below. These variables for peer0.org1.example.com are baked into the CLI container, therefore we can operate without passing them. HOWEVER, if you want to send calls to other peers or the orderer, then you will need to provide these values accordingly. Inspect the docker-compose-base.yaml for the specific paths:
 ### Step2 
@@ -154,22 +154,26 @@ For the following CLI commands against peer0.org1.example.com to work, we need t
  Environment variables for PEER0
 
 run the following commands:
-
-##CORE_PEER_MSPCONFIGPATH=/opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp
-
-##CORE_PEER_ADDRESS=peer0.org1.example.com:7051
-
-##CORE_PEER_LOCALMSPID="Org1MSP"
-
-##CORE_PEER_TLS_ROOTCERT_FILE=/opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt
+```
+CORE_PEER_MSPCONFIGPATH=/opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp
+```
+```
+CORE_PEER_ADDRESS=peer0.org1.example.com:7051
+```
+```
+CORE_PEER_LOCALMSPID="Org1MSP"
+```
+```
+CORE_PEER_TLS_ROOTCERT_FILE=/opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt
+```
 ###  Step3
 ## Create & Join Channel
 We will enter the CLI container using the docker exec command
 
 Run the following commands:
-
-`docker exec -it cli bash`
-
+```
+ docker exec -it cli bash
+```
 If successful you should see the following
 
 root@0d78bb69300d:/opt/gopath/src/github.com/hyperledger/fabric/peer#
@@ -182,11 +186,12 @@ root@0d78bb69300d:/opt/gopath/src/github.com/hyperledger/fabric/peer#
 -be sure to export or replace the $CHANNEL_NAME variable appropriately
 
 Run the following commands:
-
-  export CHANNEL_NAME=ch1
-
-##peer channel create -o orderer.example.com:7050 -c ch1 -f ./channel-artifacts/Channel.tx --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem
-
+```
+ export CHANNEL_NAME=ch1
+```
+```
+peer channel create -o orderer.example.com:7050 -c ch1 -f ./channel-artifacts/Channel.tx --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem
+```
 This command returns a genesis block - <ch1.block> - which we will use to join the channel. It contains the configuration information specified in channel.tx If you have not made any modifications to the default channel name, then the command will return you a proto titled ch1.block.
 ### Now 
   let’s join peer0.org1.example.com to the channel.
@@ -196,62 +201,64 @@ This command returns a genesis block - <ch1.block> - which we will use to join t
 - if you have created a different channel name, then pass in the appropriately named block.
 
 Run the following commands:
-
- `peer channel join -b mychannel.block`
-
+```
+ peer channel join -b mychannel.block
+```
  You can make other peers join the channel as necessary by making appropriate changes in the four environment variables we used in the Environment variables section, above.
 ### Install & Instantiate Chaincode
  First, install the chaincode onto one of the three peer nodes. These commands place the specified source code flavor onto our peer’s filesystem.
 ### this installs the chaincode
 Run the following commands:
-
-##peer chaincode install -n mycc -v 1.0 -p github.com/chaincode/chain
-
+```
+ peer chaincode install -n mycc -v 1.0 -p github.com/chaincode/chain
+```
 ### Next
  instantiate the chaincode on the channel. This will initialize the chaincode on the channel, set the endorsement policy for the chaincode, and launch a chaincode container for the targeted peer. Take note of the -P argument. This is our policy where we specify the required level of endorsement for a transaction against this chaincode to be validated.
 - be sure to replace the $CHANNEL_NAME environment variable if you have not exported it
 - if you did not install your chaincode with a name of mycc, then modify that argument as well
 
  Run the following commands:
-
- peer chaincode instantiate -o orderer.example.com:7050 --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem -C $CHANNEL_NAME -n mycc -v 1.0 -c '{"Args":["init"]}' -P 
-
+```
+peer chaincode instantiate -o orderer.example.com:7050 --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem -C $CHANNEL_NAME -n mycc -v 1.0 -c '{"Args":["init"]}' -P 
+```
 ### Now issue an invoke 
 - be sure to set the -C and -n flags appropriately
 
 Run the following commands:
-
-##peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem  -C ch1 -n mycc -c '{"Args":["writeX_1","x_1","25"]}'
-
-##peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem  -C ch1 -n mycc -c '{"Args":["writeX_2","x_2","-20"]}'
-
-##peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem  -C ch1 -n mycc -c '{"Args":["writeX_3","x_3","25"]}'
-
+```
+peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem  -C ch1 -n mycc -c '{"Args":["writeX_1","x_1","25"]}'
+```
+```
+peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem  -C ch1 -n mycc -c '{"Args":["writeX_2","x_2","-20"]}'
+```
+```
+peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem  -C ch1 -n mycc -c '{"Args":["writeX_3","x_3","25"]}'
+```
 
 Now run the following commands to get Newlamda:
-
-##peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem  -C ch1 -n mycc -c '{"Args":["ComputLamb"]}'
-
+```
+peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem  -C ch1 -n mycc -c '{"Args":["ComputLamb"]}'
+```
 ### Finally, query Lambda
-
-##peer chaincode query -n mycc -c '{"Args":["query","Lambda"]}' -C myc
-
+```
+peer chaincode query -n mycc -c '{"Args":["query","Lambda"]}' -C myc
+```
 ## Troubleshooting
 Always start your network fresh. Use the following command to remove artifacts, crypto, containers and chaincode images
-
-##./byfn.sh -m down
-
+```
+./byfn.sh -m down
+```
 ### Note
 You will see errors if you do not remove old containers and images.
 If you see Docker errors, first check your docker version (Prerequisites), and then try restarting your Docker process. Problems with Docker are oftentimes not immediately recognizable. For example, you may see errors resulting from an inability to access crypto material mounted within a container.
 If they persist remove your images and start from scratch
 
 Run the following commands:
-
+```
   docker stop $(docker ps -aq)
 
   docker rm -f $(docker ps -aq)
 
   docker rmi -f $(docker images -q)
- 
+ ```
 Go back to the home Page [click here](https://github.com/PDfork/blockchainPG/wiki)
