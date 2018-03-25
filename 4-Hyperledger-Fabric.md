@@ -1,9 +1,10 @@
 ## Hyperledger
+### 1) Introduction to Hyperledger
 Hyperledger is an open-source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chain, manufacturing and technology. These 185+ members and 8 ongoing projects, including [Hyperledger-fabric-1-0](https://www.hyperledger.org/hyperledger-fabric-1-0) and [Hyperledger Composer](https://www.hyperledger.org/projects/composer), work in concert to create an open, standardized and enterprise-grade distributed ledger framework and code base.
 
 In this chapter, the explanation will be given on how to realize the optimization scheme explained in [General Strate](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric technology in a developmental environment.
 
-### Key concept
+### 2) Key concept
 #### Anchor Peer
 A peer node on a channel that all other peers can discover and communicate with. Each Member on a channel has an anchor peer (or multiple anchor peers to prevent single point of failure), allowing for peers belonging to different Members to discover all existing peers on a channel.
 
@@ -29,7 +30,7 @@ Fabric-ca is the default Certificate Authority component, which issues PKI-based
 Each Member can own multiple peers on each channel that it subscribes to. One of these peers is serves as the leading peer for the channel, in order to communicate with the network ordering service on behalf of the member. The ordering service “delivers” blocks to the leading peer(s) on a channel, who then distribute them to other peers within the same member cluster.
 
 
-### Prerequisite 
+### 3) Prerequisite 
 The following are prerequisites for installing the required development tools:
 
     Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
@@ -149,7 +150,7 @@ $ npm -v
 ```
 
 
-### Development Environment Using Hyperledger Fabric V1.0
+### 4) Development Environment Using Hyperledger Fabric V1.0
 
  To start a development environment, we need to perform the following tasks:
 1. Create genesis block for the orderer. 
@@ -167,15 +168,15 @@ Before we begin, if you haven’t already done so, you may wish to check that yo
 unzip the file in a directory .
 ### Start the network
 We want to go through the commands manually in order to expose the syntax and functionality of each call.
-### Step1:
+#### Step1:
 Open a Terminal: 
 run the following command:
 ```
 docker-compose -f docker-compose-cli.yaml up -d
 ```
-### Environment variables
+### 5) Environment variables
 For the following CLI commands against peer0.org1.example.com to work, we need to preface our commands with the four environment variables given below. These variables for peer0.org1.example.com are baked into the CLI container, therefore we can operate without passing them. HOWEVER, if you want to send calls to other peers or the orderer, then you will need to provide these values accordingly. Inspect the docker-compose-base.yaml for the specific paths:
-### Step2 
+#### Step2 
 
  Environment variables for PEER0
 
@@ -192,7 +193,7 @@ CORE_PEER_LOCALMSPID="Org1MSP"
 ```
 CORE_PEER_TLS_ROOTCERT_FILE=/opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt
 ```
-###  Step3
+####  Step3
  Create & Join Channel
 
 We will enter the CLI container using the docker exec command
