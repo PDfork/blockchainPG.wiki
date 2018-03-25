@@ -29,15 +29,16 @@
 6) Troubleshooting
 ## [[4 Hyperledger Fabric]]
 1) Introduction to Hyperledger 
-2) Install prerequisites
+2) Key Concept
+3) Install prerequisites
    - Install cURL
    - Docker and Docker Compose
    - Go Programming Language
    - Node.js Runtime and NPM
    - Python 2.7
    - Git
-3) How to build a Network
-4) Setting up Chaincode Development Environment 
+4) How to build a Network
+5) Setting up Chaincode Development Environment 
    - Create genesis block for the orderer. 
    - Start the orderer. 
    - Start the peer. 
@@ -45,5 +46,5 @@
    - Join the peer to created channel. 
    - Compile the chaincode and start executing. 
    - Install and Instantiate the chaincode on the peer. 
-5) Troubleshooting
+6) Troubleshooting
 
