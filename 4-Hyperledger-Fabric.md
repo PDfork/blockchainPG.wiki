@@ -4,28 +4,28 @@ Hyperledger is an open-source collaborative effort created to advance cross-indu
 In this chapter, the explanation will be given on how to realize the optimization scheme explained in [General Strate](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric technology in a developmental environment.
 
 ### Key concept
-####Anchor Peer
+#### Anchor Peer
 A peer node on a channel that all other peers can discover and communicate with. Each Member on a channel has an anchor peer (or multiple anchor peers to prevent single point of failure), allowing for peers belonging to different Members to discover all existing peers on a channel.
 
-####Chaincode
+#### Chaincode
 Chaincode is software, running on a ledger, to encode assets and the transaction instructions (business logic) for modifying the assets.
 
-####Channel
+#### Channel
 A channel is a private blockchain overlay on a Fabric network, allowing for data isolation and confidentiality. A channel-specific ledger is shared across the peers in the channel, and transacting parties must be properly authenticated to a channel in order to interact with it. Channels are defined by a Configuration-Block.
 
-####Concurrency Control Version Check(CCVC)
+#### Concurrency Control Version Check(CCVC)
 Concurrency Control Version Check is a method of keeping state in sync across peers on a channel. Peers execute transactions in parallel, and before commitment to the ledger, peers check that the data read at execution time has not changed. If the data read for the transaction has changed between execution time and commitment time, then a Concurrency Control Version Check violation has occurred, and the transaction is marked as invalid on the ledger and values are not updated in the state database.
 
-####Consensus
+#### Consensus
 A broader term overarching the entire transactional flow, which serves to generate an agreement on the order and to confirm the correctness of the set of transactions constituting a block.
 
-####Current State
+#### Current State
 The current state of the ledger represents the latest values for all keys ever included in its chain transaction log. Peers commit the latest values to ledger current state for each valid transaction included in a processed block. Since current state represents all latest key values known to the channel, it is sometimes referred to as World State. Chaincode executes transaction proposals against current state data.
 
-####Fabric-ca
+#### Fabric-ca
 Fabric-ca is the default Certificate Authority component, which issues PKI-based certificates to network member organizations and their users. The CA issues one root certificate (rootCert) to each member, one enrollment certificate (eCert) to each authorized user, and a number of transaction certificates (tCerts) for each eCert.
 
-####Leading Peer
+#### Leading Peer
 Each Member can own multiple peers on each channel that it subscribes to. One of these peers is serves as the leading peer for the channel, in order to communicate with the network ordering service on behalf of the member. The ordering service “delivers” blocks to the leading peer(s) on a channel, who then distribute them to other peers within the same member cluster.
 
 
