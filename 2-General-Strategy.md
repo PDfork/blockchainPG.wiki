@@ -1,6 +1,7 @@
 ## 1) Architecture of the System
 ### Price-based Distributed Optimization in the integrated chemical production site
 If we consider an integrated chemical production site with multiple subsystems (factories), a coordinator is needed to ensure a balance between production and consumption of the shared resources. The technique of price-based coordination has been identified as a promising candidate for realizing of distributed management in process systems.This way the coordinator stimulates (or discourages) the production (or consumption) of the shared resources by individual units.By iterative price setting,the coordinator then steers the individually optimal decisions of the subsystems towards the balance of the shared resources. 
+![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/coordinator.JPG)
 
 ### Centralized Network in Chemical site
 Central device (coordinator) contains all the network resources,so a single point failure leads to have the entire network falls down. furthermore, from the security aspect,it can be way easier to attack a single point which is considered as the coordinator;as a result one possibility to overcome these issues is to apply the decentralized network like blockchain to our site.
