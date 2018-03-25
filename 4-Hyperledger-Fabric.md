@@ -168,6 +168,7 @@ CORE_PEER_TLS_ROOTCERT_FILE=/opt/gopath/src/github.com/hyperledger/fabric/peer/c
 ```
 ###  Step3
  Create & Join Channel
+
 We will enter the CLI container using the docker exec command
 
 Run the following commands:
