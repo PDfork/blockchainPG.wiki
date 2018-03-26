@@ -114,13 +114,37 @@ Note that the RPC flag is important for connecting to the web interface!
 * `geth [flags] attach ipc:{node#}/geth.ipc`: Attaches a console to an already running server.
 
 ## 4) Web Application with Truffle
-For the web application the webpack from Truffle is used. It can be installed in any directory via the command   
-`truffle unbox webpack`   
-...
-### Deploying a smart contract
-### Programming the Webinterface
-### Running the Application
+For the web application the webpack from Truffle is used. It can be installed in any directory via the command `truffle unbox webpack`.   
+The structure of the directories is following:   
+- `/app`: Location for the webinterface (Javascript application and HTML/CSS webpage)   
+- `/contracts`: Location for the Solidity smart contracts   
+- `/migrations`: Skripts for the deployment of the contracts   
+- `/test`: Location for scripts testing the contracts
 
+For further knowlegde please visit the site of the [Truffle Framework](http://truffleframework.com). To use our ready-to-use example, please download it [here](https://github.com/PDfork/blockchainPG/raw/master/Ethereum/EthCoord/EthCoord.zip) and unzip it somewhere.
+### Deploying a smart contract
+Before the contract can be deployed, one must assure that the parameters of the network connection are right. They can be edited in the file `truffle.js`. There must be created a connection, now called `ethcoord`, to specify the correct settings. The `truffle.js`-file should look like this:   
+```
+module.exports = {
+  networks: {
+    ethcoord: {
+      host: 'localhost', // Host of your network (Either 'localhost' or some IP address)
+      port: 8545, // Port through which the network can be accessed
+      network_id: '*' // Match any network ID with '*' or enter the ID of the network specifically
+    }
+  }
+}
+```
+If the contract is ready for the deployment and the network is running then run following command in the base directory of the Truffle webpack: `truffle deploy --live ethcoord`
+### Programming the Webinterface
+The structure of the `app.js`-file is divided into following parts:
+- Import of the libraries needed
+- Declaration of the contract instances and variables
+- The `window.App` structure which is devided into functions
+- The `window.addEventListener` which can handle several events, the default is the loading of the page which ensures a connection to the Ethereum network over a specified port
+### Running the Application
+To run the application each node needs to start their webapplications which is done by following command: `npm run dev`   
+This will pack your application together and run the webpage under the specified settings. The webpage can then be accessed by the default link http://localhost:8080 or by its increments 8081, 8082 and so on, if you run multiple webpacks on one machine. But this will be also displayed in each console where you run the previous command.
 
 
 ## 5) Ready-To-Use Examples
