@@ -174,7 +174,7 @@ run the following command:
 ```
 docker-compose -f docker-compose-cli.yaml up -d
 ```
-### 5) Environment variables
+#### Environment variables
 For the following CLI commands against peer0.org1.example.com to work, we need to preface our commands with the four environment variables given below. These variables for peer0.org1.example.com are baked into the CLI container, therefore we can operate without passing them. HOWEVER, if you want to send calls to other peers or the orderer, then you will need to provide these values accordingly. Inspect the docker-compose-base.yaml for the specific paths:
 #### Step2 
 
