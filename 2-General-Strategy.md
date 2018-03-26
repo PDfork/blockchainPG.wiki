@@ -34,4 +34,4 @@ As a basic example for the implementation three factories were considered with o
 
 ![](https://github.com/PDfork/blockchainPG/blob/master/Ethereum/Schematics/NetworkStructureGeneral.svg)
 
-The implementations in Ethereum and Hyperledger are designed according to this structure. The installations of the ready-to-use examples are explained on the wiki-pages [[3 Ethereum]] and [[4 Hyperledger]].
+The implementations in Ethereum and Hyperledger are designed according to this structure. The installations of the ready-to-use examples are explained on the wiki-pages [[3 Ethereum]] and [[4 Hyperledger fabric]].
