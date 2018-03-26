@@ -37,8 +37,8 @@
    - Node.js Runtime and NPM
    - Python 2.7
    - Git
-4) How to build a Network
-5) Setting up Chaincode Development Environment 
+
+4) Setting up Chaincode Development Environment 
    - Create genesis block for the orderer. 
    - Start the orderer. 
    - Start the peer. 
@@ -46,5 +46,5 @@
    - Join the peer to created channel. 
    - Compile the chaincode and start executing. 
    - Install and Instantiate the chaincode on the peer. 
-6) Troubleshooting
+5) Troubleshooting
 
