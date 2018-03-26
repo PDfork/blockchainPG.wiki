@@ -1,18 +1,18 @@
 # 1.Introduction. 
 
-Hyperledger is the open blockchain system created by the Linux Foundation. The version employed to develop the current solution is the Hyperledger Composer.
+The current solution is based in Hyperledger Composer which is an instantiation of a Chaincode over a Hyperledger Fabric Network.
 
 ## 1.1. Description of Hyperledger Composer. 
 
-Hypeledger had till November 2017 7 seven versions of the platform. Every version is intended to solve an specific scope of the potential solutions a blockchain system can offer. Hyperledger Fabric is the version created to serve as a base for development of industrial and trading solutions. IBM, a supporter and developer of the system, created a version over the Hypeledger Fabric called Composer which is intended to make easy and fast the deployment of blockchain systems. The main advantage of the Composer is to provide a REST API that can be interacted by http commands such as POST or GET with json objects. This permits to expand the options to interact with the blockchain such as mobile and web applications.
+Fabric is the Hyperledger version created to serve as a base for development of industrial and trading solutions. IBM, a supporter and developer of the system, created Composer which is intended to make easy and fast the deployment of blockchain systems by providing a REST API that can be accessed by HTTP commands such as POST or GET and JSON objects. This allows (by somehow hybridization) to expand the options to interact with the blockchain, such as mobile and web applications.
 
 ## 1.2. Structure of Hyperledger Composer. 
 
-Hyperledger Composer is installed over a Hyperledger Fabric network instance. This means that from the point of view of Fabric, Composer is a chain code (a piece of software routine installed over the Fabric Network).  Also, Hyperledger Fabric is installed over a Docker Network, which in turns means for Docker, Hypeledger Fabric is just a running service or application. Docker is a network of interconnected “containers”. A container is a piece of  software installed over the kernel of the Host OS  that allows to install and run applications without interfering or depending on it. A container can be understood as a Virtual Machine of small size. Also a fundamental concept of containers are the images. An image is a template that defines the functions and thus the behaviour of the container. These images can be downloaded from the open repository or they can be constructed to meet specific needs. 
+Hyperledger Composer is installed over a Hyperledger Fabric network instance. This means that from the point of view of Fabric, Composer is a chain code (a piece of software routine installed over the Fabric Network).  Also, Hyperledger Fabric is installed over a Docker Network, which in turns means that for Docker Hyperledger Fabric is just a running service or application. Docker is a network of interconnected “containers”. A container is a piece of  software installed over the kernel of the Host OS  that allows to install and run applications without interfering or depending on the Host OS. A container can be understood as a Virtual Machine of small size. Also a fundamental concept of containers are the images. An image is a template that defines the functions and thus the behavior of the container. These images can be downloaded from the open repository or they can be constructed to meet specific needs. 
 
 # 2. Description of the developed system. 
 
-The Docker network is based in docker-composer.yaml files where every single participant of the network with their specific functions are described. This files. To deploy the Composer network three files are needed:  
+The Docker network is based in docker-composer.yaml files where every participant with their specific roles and functions are described. To deploy the Composer network three files are needed:  
 
 ## 1. Architecture of the network. 
 
@@ -24,9 +24,9 @@ A file with ACL extension where the permissions to access, read, write or erase 
 
 ## 3. Logic of operation. 
 
-A js file. Here is established how the blockchain system is going to operate. This is a top application that in fact is a chain code running over other chaincode (Composer).
+A JS file. Here is established how the blockchain system is going to operate. This is a top application that in fact is a chain code running over other chaincode (Composer).
 
-Related to the original 3 factories complex: the system takes every time a production update from a factory that change its current value of production X0 to X1. Since the equation for global regulation states Lambda = ½ (Update production 1 +  Update production 2 +  Update production 3) is a linear function of the updates, it is valid to update the productions sequentially. Then, when one factory changes its current production value, the new Labmda equals the half of that update. This is set in the file  logic. js.
+Related to the original 3 factories optimization circuit: the system takes every time a production update from a factory that change its current value of production X0 to X1. Since the equation for global regulation states Lambda = ½ (Update production 1 +  Update production 2 +  Update production 3) is a linear function of the updates, it is valid to update the productions sequentially. Then, when one factory changes its current production value, the new Lambda equals the half of that update. This is set in the file  logic. js.
 
 The value of lambda is published in the chain so that every peer participant can read that value to computed their own local optimization which in turn will produce (eventually) another value for production that once again will change the value of the global regulator. This process of iterations will continue until the local optimizer for each factory stop updating their productions i.e. locally and globally optima are reached.
 
@@ -72,26 +72,32 @@ To download the fabric tools, sample scripts and other needed material, execute 
 
 After executing the previous script, a folder fabric-tools will be downloaded in the Home folder. Inside that folder, some scripts will be found.
 
-TeardownAllDocker.sh downloadFabric.sh teardownFabric.sh startFabric.sh stopFabric.sh createPeerAdminCard.sh
-The basic architecture of Fabric implies the existence of a central database (CouchDB), a Certification Authority and an Orderer as administrators of the network. Under their governance there can be as many peers as defined by the system.
+   TeardownAllDocker.sh 
+   downloadFabric.sh 
+   teardownFabric.sh 
+   startFabric.sh 
+   stopFabric.sh 
+   createPeerAdminCard.sh
+
+The architecture of Fabric defines the existence of a Certification Authority which contains the encryption algorithm to provide the public and private keys of the users, a database (CouchDB) where the match between public and private keys is stored, an Orderer who is going to manage the writings back to the ledger, and peers, who are going to store the blockchain.
 
 The first time to run the system there is needed to run this two files:
 
 • ./startFabric.sh script creates a basic instantiation of a Fabric network composed of:
 
-• One peer: peer0.org1.example.com
+            One peer: peer0.org1.example.com
 
-• A DB couchdb
+            A DB couchdb
 
-• A certification authority ca.org1.example.com
+            A certification authority ca.org1.example.com
 
-• An orderer.example.com
+            An orderer.example.com
 
-• And a network called composer_default
+            And a network called composer_default
 
-The script takes care of providing the correct images and services each component needs. It is important to mention that the members enlisted before are DOCKER CONTAINERS that belongs to a Docker Network that runs locally in the host machine.
+The script takes care of providing the correct images and services to each component. It is important to mention that the members enlisted before are DOCKER CONTAINERS that belongs to a Docker Network that runs locally in the host machine.
 
-After this it is needed to run the script 
+After this run the script 
 
 ./createComposerProfile.sh. 
 
@@ -119,7 +125,29 @@ Since the network was already created, there is only need to deploy the system t
 
 ### 3.2.2. Sequence to start the system. 
 
-From inside the fabric-tools folder, open a terminal an run  ./startFabric.sh and then ./createComposerProfile.sh. If other Fabric networks were previously created , run ./teardownFabric.sh and  ./teardownAllDocker.sh. For the last command choose option 1 when asked. From inside the unzipped folder, open a terminal an execute composer runtime install --card PeerAdmin@production-network --businessNetworkName production-network then execute composer network start --card PeerAdmin@production-network --networkAdmin admin --networkAdminEnrollSecret adminpw --archiveFile production-network@0.1.11.bna
+From inside the fabric-tools folder, open a terminal an run 
+
+./startFabric.sh 
+
+then 
+
+./createComposerProfile.sh. 
+
+If other Fabric networks were previously created  run 
+
+./teardownFabric.sh 
+
+and  
+
+./teardownAllDocker.sh. 
+
+For the last command choose option 1 when asked. From inside the unzipped folder, open a terminal an execute 
+
+composer runtime install --card PeerAdmin@production-network --businessNetworkName production-network 
+
+then execute 
+
+composer network start --card PeerAdmin@production-network --networkAdmin admin --networkAdminEnrollSecret adminpw --archiveFile production-network@0.1.11.bna
 
 To include the admin@production-network.card in the directory of cards, the following command should be executed:
 composer card import --file admin@production-network.card
@@ -128,11 +156,13 @@ At this point, the system should be running without problems. To test if it is o
 
 composer network ping --card admin@production-network
 
-Finally, create the rest API by executing:
+Create the rest API by executing:
 
 • composer-rest-server
 
 By launching the REST API, the system will ask for a credential. Provide the admin@production-network.card with password (if needed) adminpw. At the end of the deploying, the REST API should be running. This terminal can not be closed or the REST API should stop. From a search engine the rest can be acceded at http://localhost:3000/explorer. If the host can be acceded by other computers (defined network), by replacing “localhost” with the ip address of the host, they can access the server and thus interact with it.
+
+CAUTION. After completed all the previous steps, the host will work as a web server instantiated in the terminal where all the commands were executed. Then that terminal MUST NEVER get closed. At least for the time the system would work.
 
 # 4. Definition of the blockchain database. 
 
@@ -152,3 +182,17 @@ After After updating the production, the system computes a new value for lambda 
 
 Finally, through Python scripts each machine can locally interact with the database to read or write back
 data so to implement the local optimization for each participant. The files are executed asynchronously.
+
+Open the python scripts f1, f2, f3 and sf1 in a text editor. In parallel open a terminal and type 
+
+ifconfig
+
+Then proceed to check the ip address of the host computer. The ip displayed in the python scripts MUST be the same as the host. Change the ip if needed.
+
+Once checked the ips, open a terminal where the python scripts were stored and execute
+
+python sf1.py
+
+This script will deploy all the definitions of participants and assests.
+
+From here and on, the system can be interacted by the scripts f1.py, f2.py or f3.py, in any desired order. To run any of these files type in the terminal python and then the name of the file to execute.
