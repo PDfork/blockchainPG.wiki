@@ -11,7 +11,7 @@ The objective of the project group is to use the given case study (including a L
 The task of this project group can be divided into the following tasks:
 - Getting familiar with the blockchain technology
 - Evaluating suitable blockchain frameworks
-- Programming of the smart contracts
+- Programming of the smart contracts (= code that runs on the blockchain)
 - Executing the smart contracts on a test net
 - Running the smart contracts on different nodes that simulate the different agents
 - Tuning of blockchain properties
