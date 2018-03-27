@@ -1,4 +1,3 @@
-> # Ethereum
 In simple words, [Ethereum](https://www.ethereum.org/) is an open software platform based on blockchain technology that enables developers to build and deploy decentralized applications.
 
 In this chapter, the explanation will be given on how to realize the optimization scheme explained in [General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Ethereum technology in a developmental environment.
@@ -149,9 +148,11 @@ This will pack your application together and run the webpage under the specified
 
 ## 5) Ready-To-Use Examples
 ### Auxiliary Scripts
-* Initialize and set up a network with 3 nodes by using the two **init** and **start** shell scripts. These scripts can be executed by typing:
-* `bash init.sh`
-* `bash start.sh`
+Initialize and set up a network with 3 nodes by using the two **init** and **start** shell scripts. These scripts can be executed by typing:   
+`bash init.sh`
+> Initializes the network and for reinitialization just delete the directories **chaindata** and **lightchaindata**, make sure that the previous accounts are kept and rerun the **init.sh** script.    
+`bash start.sh`
+> Starts the networks in different consoles. Check the bootnode information, if the nodes are not connected properly.
 ### SumWebApp
 **Step by step**:
 1. Download with wget https://github.com/PDfork/blockchainPG/blob/master/Ethereum/SumWebApp/Summation.tar.gz and unzip the Summation.tar.gz with tar -zxvf Summation.tar.gz
@@ -168,15 +169,17 @@ It can be downloaded here (add a link).
 2. Enter the passwords defined for the nodes (alternatively: What about the password script?)
 3. Open a terminal in the Node1 folder and type `truffle deploy`. The smart contracts will be compiled and written onto the blockchain.
 4. Open 3 terminals in the Node# folders and type `npm run dev` in each of them. Now the HTML-Interfaces will be accessible.
-5. Open a webbrowser and open the following webpages:
-http://localhost:8080
-http://localhost:8081
+5. Open a webbrowser and open the following webpages:   
+http://localhost:8080   
+http://localhost:8081   
 http://localhost:8082
 6. Now the system is fully functional and can be used.
 
 
-6) Troubleshooting
+## 6) Troubleshooting
 1. Issue: Block exceeds Gas Limit
-....
-2. Issue: 
+> ...
+2. Issue: Connection to the Smart Contract is not working
+> ...
+3. Issue: ...
 
