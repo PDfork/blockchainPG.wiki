@@ -14,4 +14,4 @@ The task of this project group can be divided into the following tasks:
 - Programming of the smart contracts
 - Executing the smart contracts on a test net
 - Running the smart contracts on different nodes that simulate the different agents
-- Tuining of blockchain properties
+- Tuning of blockchain properties
