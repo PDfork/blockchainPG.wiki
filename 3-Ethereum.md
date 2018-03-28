@@ -139,22 +139,22 @@ If the contract is ready for the deployment and the network is running then run 
 The structure of the `app.js`-file is divided into following parts:
 - Import of the libraries needed
 - Declaration of the contract instances and variables
-- The `window.App` structure which is devided into functions
+- The `window.App` structure that is devided into functions in which the logic of the application is programmed
 - The `window.addEventListener` which can handle several events, the default is the loading of the page which ensures a connection to the Ethereum network over a specified port
 ### Running the Application
-To run the application each node needs to start their webapplications which is done by following command: `npm run dev`   
-This will pack your application together and run the webpage under the specified settings. The webpage can then be accessed by the default link http://localhost:8080 or by its increments 8081, 8082 and so on, if you run multiple webpacks on one machine. But this will be also displayed in each console where you run the previous command.
+To run the application each node needs to start their webapplications which is done by following command in the according base directory: `npm run dev`   
+This will pack your application together and run the webpage under the specified settings. The webpage can then be accessed by the default link http://localhost:8080 or by its increments 8081, 8082 and so on, if you run multiple webpacks on one machine. But this will be also displayed in each console where you run the command.
 
 
 ## 5) Ready-To-Use Examples
 ### Auxiliary Scripts
 Initialize and set up a network with 3 nodes by using the two **init** and **start** shell scripts. These scripts can be executed by typing:   
-`bash init.sh`
-> Initializes the network and for reinitialization just delete the directories **chaindata** and **lightchaindata**, make sure that the previous accounts are kept and rerun the **init.sh** script.    
-`bash start.sh`
-> Starts the networks in different consoles. Check the bootnode information, if the nodes are not connected properly.
+- `bash init.sh`   
+Initializes the network and for reinitialization just delete the directories **chaindata** and **lightchaindata**, make sure that the previous accounts are kept and rerun the **init.sh** script.    
+- `bash start.sh`   
+Starts the networks in different consoles. Check the bootnode information, if the nodes are not connected properly.
 ### SumWebApp
-**Step by step**:
+This application shows how to call a function of the smart contract via the webinterface with a simple summation example.
 1. Download with wget https://github.com/PDfork/blockchainPG/blob/master/Ethereum/SumWebApp/Summation.tar.gz and unzip the Summation.tar.gz with tar -zxvf Summation.tar.gz
 2. Run first the development network of truffle with `truffle develop` inside of the Summation folder.
 3. Run in another terminal the web server with `npm run dev` also inside of the Summation folder.
@@ -177,9 +177,9 @@ http://localhost:8082
 
 
 ## 6) Troubleshooting
-1. Issue: Block exceeds Gas Limit
-> ...
-2. Issue: Connection to the Smart Contract is not working
-> ...
-3. Issue: ...
-
+1. Issue: *Block exceeds Gas Limit*   
+Reinitialize the geth network by deleting from each node the chaindata directories and initialize it again by the `init.sh` script.
+2. Issue: *Connection to the Smart Contract is not working*   
+Check your port settings and make sure that the smart contract is deployed and that enough gas is given for calling the smart contract functions.
+3. Issue: *Truffle and/or NPM commands are not working*   
+Install again NPM and/or Truffle in the used directory.
