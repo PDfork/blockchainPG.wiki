@@ -5,8 +5,7 @@
 ## [[2 General Strategy]]
 1) Architecture of the System
 2) Optimization Scheme
-
-
+3) Basic Example
 
 ## [[3 Ethereum]]
 1) Explanation of the used Frameworks and Applications
