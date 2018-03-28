@@ -49,18 +49,18 @@
 
 ## [[5 Hyperledger Composer]]
 1) Introduction
-  - Description of Hyperledger Composer
-  - Structure of Hyperledger Composer
+   - Description of Hyperledger Composer
+   - Structure of Hyperledger Composer
 
 2) Description of the developed system
-  - Architecture of the network
-  - Permissions for each participant
-  - Logic of operation
+   - Architecture of the network
+   - Permissions for each participant
+   - Logic of operation
 
 3) Sequence to deploy and test the system
-  - Installing all the requirements
+   - Installing all the requirements
     * Sequence of installation
-  - Starting up Services sequence 
+   - Starting up Services sequence 
     * Download the files
     * Sequence to start the system
 
