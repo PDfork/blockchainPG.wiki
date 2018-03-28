@@ -47,3 +47,23 @@
    - Install and Instantiate the chaincode on the peer. 
 5) Troubleshooting
 
+## [[5 Hyperledger Composer]]
+1) Introduction
+  - Description of Hyperledger Composer
+  - Structure of Hyperledger Composer
+
+2) Description of the developed system
+  - Architecture of the network
+  - Permissions for each participant
+  - Logic of operation
+
+3) Sequence to deploy and test the system
+  - Installing all the requirements
+    * Sequence of installation
+  - Starting up Services sequence 
+    * Download the files
+    * Sequence to start the system
+
+4) Definition of the blockchain database
+
+
