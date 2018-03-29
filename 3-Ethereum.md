@@ -155,7 +155,7 @@ Initializes the network and for reinitialization just delete the directories **c
 Starts the networks in different consoles. Check the bootnode information, if the nodes are not connected properly.
 ### SumWebApp
 This application shows how to call a function of the smart contract via the webinterface with a simple summation example.
-1. Download with wget https://github.com/PDfork/blockchainPG/blob/master/Ethereum/SumWebApp/Summation.tar.gz and unzip the Summation.tar.gz with tar -zxvf Summation.tar.gz
+1. Download it [here](https://github.com/PDfork/blockchainPG/raw/master/Ethereum/Additional/SumWebApp/Summation.tar.gz) and unzip the Summation.tar.gz with `tar -zxvf Summation.tar.gz`
 2. Run first the development network of truffle with `truffle develop` inside of the Summation folder.
 3. Run in another terminal the web server with `npm run dev` also inside of the Summation folder.
 4. Deploy the contracts by typing in the development terminal of truffle `deploy`
