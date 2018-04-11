@@ -164,8 +164,7 @@ $ npm -v
 `$GOPATH/src/github.com/hyperledger/fabric/`
 First : Install prerequisites
 Before we begin, if you haven’t already done so, you may wish to check that you have all the Prerequisites installed on the platform(s) on which you’ll be developing blockchain applications and/or operating Hyperledger Fabric.
-[Download the demo here](https://github.com/PDfork/blockchainPG/raw/master/Hyperledger/Local%20Optim.tar.gz)
-unzip the file in a directory .
+[Download the demo here](https://github.com/PDfork/blockchainPG/raw/master/Hyperledger/Local%20Optim.tar.gz).
 ### Start the network
 We want to go through the commands manually in order to expose the syntax and functionality of each call.
 #### Step1:
@@ -240,7 +239,7 @@ Run the following command to installs the chaincode:
 ```
  peer chaincode install -n mycc -v 1.0 -p github.com/chaincode/chain
 ```
-###  instantiate the chaincode on the channel
+###  Instantiate the chaincode on the channel
  This will initialize the chaincode on the channel, set the endorsement policy for the chaincode, and launch a chaincode container for the targeted peer. Take note of the -P argument. This is our policy where we specify the required level of endorsement for a transaction against this chaincode to be validated.
 - be sure to replace the $CHANNEL_NAME environment variable if you have not exported it
 - if you did not install your chaincode with a name of mycc, then modify that argument as well
@@ -267,7 +266,7 @@ Now run the following commands to get Newlamda:
 ```
 peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem  -C ch1 -n mycc -c '{"Args":["ComputLamb"]}'
 ```
- to query Lambda run the following commmand:
+ To query Lambda run the following commmand:
 ```
 peer chaincode query -n mycc -c '{"Args":["query","Lambda"]}' -C myc
 ```
