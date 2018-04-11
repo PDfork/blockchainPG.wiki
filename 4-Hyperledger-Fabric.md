@@ -164,7 +164,7 @@ $ npm -v
 `$GOPATH/src/github.com/hyperledger/fabric/`
 First : Install prerequisites
 Before we begin, if you haven’t already done so, you may wish to check that you have all the Prerequisites installed on the platform(s) on which you’ll be developing blockchain applications and/or operating Hyperledger Fabric.
-[Download here](https://github.com/PDfork/blockchainPG/raw/master/Hyperledger/Local%20Optim.tar.gz)
+[Download the demo here](https://github.com/PDfork/blockchainPG/raw/master/Hyperledger/Local%20Optim.tar.gz)
 unzip the file in a directory .
 ### Start the network
 We want to go through the commands manually in order to expose the syntax and functionality of each call.
@@ -175,7 +175,7 @@ run the following command:
 docker-compose -f docker-compose-cli.yaml up -d
 ```
 #### Environment variables
-For the following CLI commands against peer0.org1.example.com to work, we need to preface our commands with the four environment variables given below. These variables for peer0.org1.example.com are baked into the CLI container, therefore we can operate without passing them. HOWEVER, if you want to send calls to other peers or the orderer, then you will need to provide these values accordingly. Inspect the docker-compose-base.yaml for the specific paths:
+For the following CLI commands against peer0.org1.example.com to work, we need to preface our commands with the four environment variables given below. These variables for peer0.org1.example.com are baked into the CLI container, therefore we can operate without passing them. However, if you want to send calls to other peers or the orderer, then you will need to provide these values accordingly. Inspect the docker-compose-base.yaml for the specific paths:
 #### Step2 
 
  Environment variables for PEER0
@@ -222,11 +222,11 @@ peer channel create -o orderer.example.com:7050 -c ch1 -f ./channel-artifacts/Ch
 ```
 This command returns a genesis block - <ch1.block> - which we will use to join the channel. It contains the configuration information specified in channel.tx If you have not made any modifications to the default channel name, then the command will return you a proto titled ch1.block.
 ```
-  let’s join peer0.org1.example.com to the channel.
+  Let’s join peer0.org1.example.com to the channel
 - By default, this joins ``peer0.org1.example.com`` only
-- the <channel-ID.block> was returned by the previous command
-- if you have not modified the channel name, you will join with mychannel.block
-- if you have created a different channel name, then pass in the appropriately named block.
+- The <channel-ID.block> was returned by the previous command
+- If you have not modified the channel name, you will join with mychannel.block
+- If you have created a different channel name, then pass in the appropriately named block.
 ```
 Run the following commands:
 ```
@@ -235,8 +235,8 @@ Run the following commands:
  You can make other peers join the channel as necessary by making appropriate changes in the four environment variables we used in the Environment variables section, above.
 ### Install & Instantiate Chaincode
  First, install the chaincode onto one of the three peer nodes. These commands place the specified source code flavor onto our peer’s filesystem.
-### this installs the chaincode
-Run the following commands:
+
+Run the following command to installs the chaincode:
 ```
  peer chaincode install -n mycc -v 1.0 -p github.com/chaincode/chain
 ```
@@ -249,7 +249,7 @@ Run the following commands:
 ```
 peer chaincode instantiate -o orderer.example.com:7050 --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem -C $CHANNEL_NAME -n mycc -v 1.0 -c '{"Args":["init"]}' -P 
 ```
-### Now issue an invoke 
+##### Now issue an invoke 
 - be sure to set the -C and -n flags appropriately
 
 Run the following commands:
@@ -267,7 +267,7 @@ Now run the following commands to get Newlamda:
 ```
 peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem  -C ch1 -n mycc -c '{"Args":["ComputLamb"]}'
 ```
- Finally, query Lambda
+ to query Lambda run the following commmand:
 ```
 peer chaincode query -n mycc -c '{"Args":["query","Lambda"]}' -C myc
 ```
@@ -278,7 +278,7 @@ Always start your network fresh. Use the following command to remove artifacts, 
 ```
 ### Note
 You will see errors if you do not remove old containers and images.
-If you see Docker errors, first check your docker version (Prerequisites), and then try restarting your Docker process. Problems with Docker are oftentimes not immediately recognizable. For example, you may see errors resulting from an inability to access crypto material mounted within a container.
+If you see docker errors, first check your docker version (Prerequisites), and then try restarting your docker process. Problems with docker are oftentimes not immediately recognizable. For example, you may see errors resulting from an inability to access crypto material mounted within a container.
 If they persist remove your images and start from scratch
 
 Run the following commands:
