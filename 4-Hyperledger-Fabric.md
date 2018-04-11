@@ -1,6 +1,6 @@
 ## Hyperledger
 ### 1) Introduction to Hyperledger
-Hyperledger is an open-source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chain, manufacturing and technology. These 185+ members and 8 ongoing projects, including [Hyperledger-fabric-1-0](https://www.hyperledger.org/hyperledger-fabric-1-0) and [Hyperledger Composer](https://www.hyperledger.org/projects/composer), work in concert to create an open, standardized and enterprise-grade distributed ledger framework and code base.
+Hyperledger is an open-source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chain, manufacturing and technology. These 185+ members and 8 ongoing projects, including [Hyperledger Fabric](https://www.hyperledger.org/hyperledger-fabric-1-0) and [Hyperledger Composer](https://www.hyperledger.org/projects/composer), work in concert to create an open, standardized and enterprise-grade distributed ledger framework and code base.
 
 In this chapter, the explanation will be given on how to realize the optimization scheme explained in [General Strate](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric technology in a developmental environment.
 
@@ -221,16 +221,16 @@ Run the following commands:
 peer channel create -o orderer.example.com:7050 -c ch1 -f ./channel-artifacts/Channel.tx --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem
 ```
 This command returns a genesis block - <ch1.block> - which we will use to join the channel. It contains the configuration information specified in channel.tx If you have not made any modifications to the default channel name, then the command will return you a proto titled ch1.block.
-### Now 
+```
   let’s join peer0.org1.example.com to the channel.
 - By default, this joins ``peer0.org1.example.com`` only
 - the <channel-ID.block> was returned by the previous command
 - if you have not modified the channel name, you will join with mychannel.block
 - if you have created a different channel name, then pass in the appropriately named block.
-
+```
 Run the following commands:
 ```
- peer channel join -b mychannel.block
+ peer channel join -b ch1.block
 ```
  You can make other peers join the channel as necessary by making appropriate changes in the four environment variables we used in the Environment variables section, above.
 ### Install & Instantiate Chaincode
@@ -240,8 +240,8 @@ Run the following commands:
 ```
  peer chaincode install -n mycc -v 1.0 -p github.com/chaincode/chain
 ```
-### Next
- instantiate the chaincode on the channel. This will initialize the chaincode on the channel, set the endorsement policy for the chaincode, and launch a chaincode container for the targeted peer. Take note of the -P argument. This is our policy where we specify the required level of endorsement for a transaction against this chaincode to be validated.
+###  instantiate the chaincode on the channel
+ This will initialize the chaincode on the channel, set the endorsement policy for the chaincode, and launch a chaincode container for the targeted peer. Take note of the -P argument. This is our policy where we specify the required level of endorsement for a transaction against this chaincode to be validated.
 - be sure to replace the $CHANNEL_NAME environment variable if you have not exported it
 - if you did not install your chaincode with a name of mycc, then modify that argument as well
 
@@ -267,7 +267,7 @@ Now run the following commands to get Newlamda:
 ```
 peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem  -C ch1 -n mycc -c '{"Args":["ComputLamb"]}'
 ```
-### Finally, query Lambda
+ Finally, query Lambda
 ```
 peer chaincode query -n mycc -c '{"Args":["query","Lambda"]}' -C myc
 ```
