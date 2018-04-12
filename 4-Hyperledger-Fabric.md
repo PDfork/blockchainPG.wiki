@@ -5,6 +5,7 @@ Hyperledger is an open-source collaborative effort created to advance cross-indu
 In this chapter, the explanation will be given on how to realize the optimization scheme explained in [General Strate](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric technology in a developmental environment.
 
 ### 2) Key concept
+[More details check here](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Fabric%201.0%20Sample%20network.md)
 #### Anchor Peer
 A peer node on a channel that all other peers can discover and communicate with. Each Member on a channel has an anchor peer (or multiple anchor peers to prevent single point of failure), allowing for peers belonging to different Members to discover all existing peers on a channel.
 
