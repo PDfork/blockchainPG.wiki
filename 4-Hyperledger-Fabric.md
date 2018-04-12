@@ -9,7 +9,7 @@ In this chapter, the explanation will be given on how to realize the optimizatio
 A peer node on a channel that all other peers can discover and communicate with. Each Member on a channel has an anchor peer (or multiple anchor peers to prevent single point of failure), allowing for peers belonging to different Members to discover all existing peers on a channel.
 
 #### Chaincode
-Chaincode is software, running on a ledger, to encode assets and the transaction instructions (business logic) for modifying the assets.
+Chaincode is the term for smart contracts for the hyperledger framework, running on a ledger, to encode assets and the transaction instructions (business logic) for modifying the assets.
 
 #### Channel
 A channel is a private blockchain overlay on a Fabric network, allowing for data isolation and confidentiality. A channel-specific ledger is shared across the peers in the channel, and transacting parties must be properly authenticated to a channel in order to interact with it. Channels are defined by a Configuration-Block.
