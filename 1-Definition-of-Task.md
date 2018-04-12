@@ -6,7 +6,7 @@ The idea in this project is to not have a single coordinator but to do the updat
 
 
 ### OBJECTIVE:
-The objective of the project group is to use the given case study (including a Lagrangian based distributed optimization scheme) and existing blockchain technology to implement the coordinator of the optimization scheme as a smart contract.
+The objective of the project is to use the given case study (including a Lagrangian based distributed optimization scheme) and existing blockchain technology to implement the coordinator of the optimization scheme as a smart contract.
 ### TASKS:
 The task of this project group can be divided into the following tasks:
 - Getting familiar with the blockchain technology
