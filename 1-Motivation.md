@@ -11,7 +11,7 @@
 ## 3) Case Study
 Consider an industrial production complex where each individual plant exchanges the resources which can be Electricity,Fuel gas, steam and intermediates via networks;besides,the units keep their autonomy and each has its own model and constraints and also the economic performance indicator.
 In the process industries,energy and also resource efficiency because of the economic reasons and the Carbon footprint are the central concern. In order to overcome these issues,the design of the plants is important, but the way that plants are operated can influence our network significantly as well,so a central entity that coordinates the individual decisions by issuing some global reference signals can be a solution.In our case study,the technique which is referred to as price-based method based on the Lagrangian decomposition is suggested
-### price-based Coordination.
+### 3.1) price-based Coordination.
 In the price-based scheme the different units take part which can have the role of producers or consumers and there exists an auctioneer with the goal of finding the equilibrium price in different iterations dynamically based on the demand and supply responses of the units,so the coordinator evaluates the demand and supply of all the units for the certain price and if the supply of a certain good exceeds the demand, the coordinator will decrease the price of this good so by this way it provides the incentive to demand more and to supply less.Vice versa, if the demand is higher than the supply, the price is increased to encourage the units to increase supply or to demand less.
 
 ### 3.2) Price-based Coordination in Chemical Production Site
