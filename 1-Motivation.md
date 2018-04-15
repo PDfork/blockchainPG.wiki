@@ -1,3 +1,3 @@
-## 1)Distributed Optimization
-## 2)Blockchain
-## Case Study
+## 1) Distributed Optimization
+## 2) Blockchain
+## 3) Case Study
