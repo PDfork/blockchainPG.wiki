@@ -8,7 +8,7 @@
 
 
 
-## 3) Case Study
+## 3.1) Case Study
 Consider an industrial production complex where each individual plant exchanges the resources which can be Electricity,Fuel gas, steam and intermediates via networks;besides,the units keep their autonomy and has it owns model and constraints and also the economic performance indicator.
 In the process industries,energy and also resource efficiency because of the economic reasons and the Carbon footprint are the central concern. In order to overcome these issues,the design of the plants is important, but the way that plants are operated can influence our network significantly as well,so a central entity that coordinates the individual decisions by issuing some global reference signals can be a solution.In our case study,the technique which is referred to as price-based method based on the Lagrangian decomposition is suggested.
 ### Price-based Coordination in Chemical Production Site
