@@ -1,3 +1,20 @@
 ## 1) Distributed Optimization
+
+
+
+
 ## 2) Blockchain
+
+
+
+
 ## 3) Case Study
+Consider an industrial production complex where each individual plant exchanges the resources which can be Electricity,Fuel gas, steam and intermediates via networks;besides,the units keep their autonomy and has it owns model and constraints and also the economic performance indicator.
+In the process industries,energy and also resource efficiency because of the economic reasons and the Carbon footprint are the central concern. In order to overcome these issues,the design of the plants is important, but the way that plants are operated can influence our network significantly as well,so a central entity that coordinates the individual decisions by issuing some global reference signals can be a solution.In our case study,the technique which is referred to as price-based method based on the Lagrangian decomposition is suggested.
+### Price-based Coordination in Chemical Production Site
+The different production plants are combined to the production site which is set up with a central coordinator.Each plant is optimized by its own optimizer, and are strongly connected to the network of shared resources,which link the plants on the site.Because of the limited resources or no storage capacity, it is necessary to balance the quantities that are fed to or taken from the network. The central site management has only limited influence about the individual units and their local optimizers but it has this ability to adjust the transfer prices in each iteration for the shared resources in this distributed production site, so while the plants keep their autonomy,the central management can give incentives to change the individual operation in order to contribute to balanced networks in the production site.
+In order to realize the price-based coordination, the optimization scheme is introduced in the next section( part 2).
+
+
+
+
