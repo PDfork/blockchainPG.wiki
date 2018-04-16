@@ -1,11 +1,14 @@
 # Table of Contents:
 
 ## [[1 Motivation]]
+1) Distributed Optimization
+2) Blockchain
+3) Case Study: Industrial Production Site
 
 ## [[2 General Strategy]]
-1) Architecture of the System
-2) Optimization Scheme
-3) Basic Example
+1) Optimization Scheme
+2) Implementation in Ethereum
+3) Implementation in Hyperledger
 
 ## [[3 Ethereum]]
 1) Explanation of the used Frameworks and Applications
