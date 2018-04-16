@@ -151,7 +151,7 @@ $ node -v
 $ npm -v
 ```
 
- ## Installation of Hyperledger Fabric
+ ## Installation of Hyperledger Fabric V1.0
    Now that we have installed all prerequisites, we can compile and install fabric. First, clone fabric repo.
 ```
 $ mkdir -p $GOPATH/src/github.com/hyperledger/
