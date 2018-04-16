@@ -176,7 +176,7 @@ $ cd examples/e2e_cli/ && ./network_setup.sh up
 ```
    On successful installation of fabric, we should see the following output as a result of above command execution.
 
-===================== All GOOD, End-2-End execution completed =====================
+       All GOOD, End-2-End execution completed 
 
 ```
  _____   _   _   ____            _____   ____    _____
