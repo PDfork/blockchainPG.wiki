@@ -178,13 +178,14 @@ $ cd examples/e2e_cli/ && ./network_setup.sh up
 
 ===================== All GOOD, End-2-End execution completed =====================
 
-
+```
  _____   _   _   ____            _____   ____    _____
 | ____| | \ | | |  _ \          | ____| |___ \  | ____|
 |  _|   |  \| | | | | |  _____  |  _|     __) | |  _|
 | |___  | |\  | | |_| | |_____| | |___   / __/  | |___
 |_____| |_| \_| |____/          |_____| |_____| |_____|
 
+```
 ### 4) Development Environment Using Hyperledger Fabric 
 
  To start a development environment, we need to perform the following tasks:
