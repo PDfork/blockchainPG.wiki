@@ -151,8 +151,41 @@ $ node -v
 $ npm -v
 ```
 
+ ## Installation of Hyperledger Fabric
+   Now that we have installed all prerequisites, we can compile and install fabric. First, clone fabric repo.
+```
+$ mkdir -p $GOPATH/src/github.com/hyperledger/
 
-### 4) Development Environment Using Hyperledger Fabric V1.0
+$ cd $GOPATH/src/github.com/hyperledger/ 
+
+$ git clone https://github.com/hyperledger/fabric.git
+```
+```
+$ cd fabric
+
+$ git reset --hard 5fb31ddd24d6441b0d499b9bb211632800044512
+
+```
+   Compile and install fabric
+```
+$ make
+```
+   Verification by running end to end test
+```
+$ cd examples/e2e_cli/ && ./network_setup.sh up
+```
+   On successful installation of fabric, we should see the following output as a result of above command execution.
+
+===================== All GOOD, End-2-End execution completed =====================
+
+
+ _____   _   _   ____            _____   ____    _____
+| ____| | \ | | |  _ \          | ____| |___ \  | ____|
+|  _|   |  \| | | | | |  _____  |  _|     __) | |  _|
+| |___  | |\  | | |_| | |_____| | |___   / __/  | |___
+|_____| |_| \_| |____/          |_____| |_____| |_____|
+
+### 4) Development Environment Using Hyperledger Fabric 
 
  To start a development environment, we need to perform the following tasks:
 1. Create genesis block for the orderer. 
