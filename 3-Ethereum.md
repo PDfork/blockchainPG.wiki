@@ -1,26 +1,21 @@
-In simple words, [Ethereum](https://www.ethereum.org/) is an open software platform based on blockchain technology that enables developers to build and deploy decentralized applications.
+In simple words, [Ethereum](https://www.ethereum.org/) is an open-source platform based on the blockchain technology that enables developers to build and deploy decentralized applications.
 
-In this chapter, the explanation will be given on how to realize the optimization scheme explained in [General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Ethereum technology in a developmental environment.
+In this chapter, the necessary steps will be given on how to implement the optimization scheme explained in [General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy).
 
 ## 1) Explanation of the used Frameworks and Applications
 
 
 ### **What is a smart contract?**
-[Smart contract](https://blockgeeks.com/guides/smart-contracts/) is just a phrase used to describe computer code that can facilitate the exchange of money, content, property, shares or anything of value. When running on the blockchain a smart contract becomes like a self-operating computer program that automatically is  executed when specific conditions are met. Since smart contracts are stored on the blockchain they run exactly as programmed without any possibility of censorship, downtime, fraud or third party interference.
-1. A contract which is written as a piece of code into the blockchain. Individuals are anonymous and the contract is the ledger.
-2. If a triggering event like an expiration date or strike price is hit the contract executes itself according to the coded terms.
-3. Regulators can use the blockchain to understand the activity in the market while the privacy of individual participants is ensured.
+[Smart contract](https://blockgeeks.com/guides/smart-contracts/) is just a phrase used to describe computer code that can facilitate the exchange of money, content, property, shares or anything of value. When running on the blockchain, a smart contract is executed via the Ethereum Virtual Machine. If a triggering event like an expiration date or strike price is hit the contract executes itself according to the coded terms. Since smart contracts are stored on the blockchain, they run exactly as programmed without any possibility of censorship, downtime, fraud or third party interference. Regulators can use the blockchain to understand the activity in the market and individuals are kept anonymous.
 ### What is a private testnet?
-Typically, if one wants to trade assets using the Ethereum blockchain it is necessary to connect to the global Ethereum network. Since the nature of this project is purely developmental it is crucial to create an own private network which is independent of any outer influence. This is very useful if it is not needed to use public smart contracts and if the main focus is to develop an own project on the technology. Since the creator of the private network is the only one accessing the network the creator is responsible of validating all transactions and doing all the computational work. This makes development cheaper and easier as the ability is given to flexibly and individually control the execution of transactions on the blockchain.
-### Why using Nodejs, Truffle, Puppeth and Geth?
-First of all we want to deploy a private test network with Ethereum and currently the best option is to use Go-Ethereum (geth). For deploying a network with geth, a configuration file (also called genesis file) in JSON format is needed which can be created easily with the Puppeth command-line interface wizard. If the network is running and some nodes are created, the smart contract needs to be deployed on the blockchain which is a tedious work if done manually. For that reason [Truffle](http://truffleframework.com/) simplifies the process of deploying a contract. Also it delivers a structure to create easily a DApp or webinterface. The webpack of Truffle creates a structure for the project for almost automatically deploy the contract and run the webinterface with simple commands. With the webinterface [Nodejs](https://nodejs.org/en/) comes into play. It's a javascript runtime which contains open source libraries that are needed for the connection to the blockchain and the smart contract. With these tools the implementation of the basic example explained before gets easier. In the following section the specific steps to install everything are explained.
+If one wants to trade assets using the Ethereum blockchain, it is necessary to connect to the global Ethereum network. Since the nature of this project is purely developmental, it is crucial to create an own private network which is independent of any outer influence. Since the creator of the private network is the only one accessing the network, the creator is responsible of validating all transactions and doing all the computational work. This makes development easier as the behavior of the blockchain network can be adapted individually to some extend (e.g. nodes can be added manually and the time, transactions take, could be reduced).
+### What tools are necessary?
+For deploying a private Ethereum test network, the main Ethereum client Go-Ethereum (geth) is used. For configuring the network, a configuration file (also called genesis file) in JSON format is needed which can be created easily with the command-line tool Puppeth. If the network is running and some nodes are connected, the smart contract needs to be deployed on the blockchain. The framework [Truffle](http://truffleframework.com/) simplifies the process of deploying a contract and delivers also a structure to create easily an application or webinterface. For this, a project template of Truffle called webpack delivers a structure for the project for almost automatically deploy the contract and run the webinterface with simple commands. With the webinterface [Nodejs](https://nodejs.org/en/) comes into play. It's a javascript runtime which contains open source libraries that can be used to connect to the blockchain and the smart contract. With these tools, the implementation of the basic example explained before gets easier. In the following section the specific steps to install everything are explained.
 
 
 ## 2) Technical Requirements
 ### General Requirements
 * [Ubuntu 16.04](https://www.ubuntu.com/download/desktop)
-* A sufficiently powerful computer
-* Internet access
 ### Installation of NodeJS
 * `sudo apt-get -y update && sudo apt-get -y upgrade`
 * `sudo apt-get -y install git curl npm nodejs`
@@ -122,7 +117,7 @@ The structure of the directories is following:
 
 For further knowlegde please visit the site of the [Truffle Framework](http://truffleframework.com). To use our ready-to-use example, please download it [here](https://github.com/PDfork/blockchainPG/raw/master/Ethereum/EthCoord/EthCoord.zip) and unzip it somewhere.
 ### Deploying a smart contract
-Before the contract can be deployed, one must assure that the parameters of the network connection are right. They can be edited in the file `truffle.js`. There must be created a connection, now called `ethcoord`, to specify the correct settings. The `truffle.js`-file should look like this:   
+Before the contract can be deployed, one must assure that the parameters of the network connection are right. They can be edited in the file `truffle.js`. There must be a connection, called `ethcoord` in this demo, to specify the correct settings. The `truffle.js`-file should look like this:   
 ```
 module.exports = {
   networks: {
@@ -134,15 +129,15 @@ module.exports = {
   }
 }
 ```
-If the contract is ready for the deployment and the network is running then run following command in the base directory of the Truffle webpack: `truffle deploy --live ethcoord`
+If the contract is ready for the deployment and the network is running then run the following command in the base directory of the Truffle webpack: `truffle deploy --live ethcoord`
 ### Programming the Webinterface
-The structure of the `app.js`-file is divided into following parts:
-- Import of the libraries needed
+The structure of the `app.js`-file is divided into the following parts:
+- Import of the required libraries
 - Declaration of the contract instances and variables
 - The `window.App` structure that is devided into functions in which the logic of the application is programmed
-- The `window.addEventListener` which can handle several events, the default is the loading of the page which ensures a connection to the Ethereum network over a specified port
+- The `window.addEventListener` which can handle events, the default is the loading of the page which ensures a connection to the Ethereum network over a specified port
 ### Running the Application
-To run the application each node needs to start their webapplications which is done by following command in the according base directory: `npm run dev`   
+To run the application each node needs to start their webapplications which is done by the following command in the according base directory: `npm run dev`   
 This will pack your application together and run the webpage under the specified settings. The webpage can then be accessed by the default link http://localhost:8080 or by its increments 8081, 8082 and so on, if you run multiple webpacks on one machine. But this will be also displayed in each console where you run the command.
 
 
@@ -161,19 +156,17 @@ This application shows how to call a function of the smart contract via the webi
 4. Deploy the contracts by typing in the development terminal of truffle `deploy`
 5. Now you can access the webinterface at http://localhost:8080
 
-### The Closed Loop of Distributed Optimization
+### Distributed Optimization Demo: "Ethcoord"
 This examples is the final result of the realization of the distributed optimization in Ethereum.
-It can be downloaded here (add a link).
+It can be downloaded [here](https://github.com/PDfork/blockchainPG/raw/master/Ethereum/EthCoord/EthCoord.zip).
 
-1. Create a network with 3 nodes as explained above and start it up using the **start.sh** script. 3 consoles will open.
-2. Enter the passwords defined for the nodes (alternatively: What about the password script?)
-3. Open a terminal in the Node1 folder and type `truffle deploy`. The smart contracts will be compiled and written onto the blockchain.
-4. Open 3 terminals in the Node# folders and type `npm run dev` in each of them. Now the HTML-Interfaces will be accessible.
-5. Open a webbrowser and open the following webpages:   
+1. Unzip the archive   
+2. Run the script `run` and wait until it finishes
+3. Open a webbrowser and open the following webpages:   
 http://localhost:8080   
 http://localhost:8081   
 http://localhost:8082
-6. Now the system is fully functional and can be used.
+4. Now the system is fully functional and can be used
 
 
 ## 6) Troubleshooting
