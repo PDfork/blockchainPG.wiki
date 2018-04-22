@@ -6,8 +6,9 @@ Large number of units with flexible power consumption are expected to be part of
 Each participating unit can communicate with a central entity to achieve the performance of the centralized  algorithm, i.e., a network-wide objective while keeping flexibility. The optimal value returned by the distributed optimization algorithm coincides with the optimal value of the minimization problem. The distributed optimization algorithm is based on the same cost function that is to be solved in the centralized case. Instead of solving one minimization problem, several iterations are performed at every time step, in which every participant minimizes only over its own control variables. The central entity communicates the aggregated performance output between the systems which can be thought of as prices given to each participant, and mathematically these would be the Lagrange multipliers that are used by the central entity to weight each central optimization for each participant. These prices would be updated until the optimum weights are reached, and these weights should then be used as prices for each participant in the smart contract 
 
 ### References:
-[ (1) R. Halvgaard, L. Vandenberghe, N.K. Poulsen, H. Madsen and J. B. Jørgensen, “Distributed Model Predictive Control for Smart Energy Systems,” IEEE TRANSACTIONS ON SMART GRID, VOL. 7, NO. 3, pp.1675-1682, MAY 2016 ]
-[ (2) P. Braun, L. Grüne, C. M. Kellett, S. R. Weller, and K. Worthmann,  “ Predictive Control of a Smart Grid: A Distributed Optimization Algorithm with Centralized Performance Properties,” IEEE 54th Annual Conference on Decision and Control (CDC), pp.5593-5598, December 15-18, 2015. Osaka, Japan ]
+[1] R. Halvgaard, L. Vandenberghe, N.K. Poulsen, H. Madsen and J. B. Jørgensen, “Distributed Model Predictive Control for Smart Energy Systems,” IEEE TRANSACTIONS ON SMART GRID, VOL. 7, NO. 3, pp.1675-1682, MAY 2016
+
+[2] P. Braun, L. Grüne, C. M. Kellett, S. R. Weller, and K. Worthmann,  “ Predictive Control of a Smart Grid: A Distributed Optimization Algorithm with Centralized Performance Properties,” IEEE 54th Annual Conference on Decision and Control (CDC), pp.5593-5598, December 15-18, 2015. Osaka, Japan 
 
 
 
