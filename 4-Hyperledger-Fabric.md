@@ -1,12 +1,10 @@
 ## Hyperledger
-### 1) Introduction to Hyperledger
 Hyperledger is an open-source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chain, manufacturing and technology. These 185+ members and 8 ongoing projects, including [Hyperledger Fabric](https://www.hyperledger.org/hyperledger-fabric-1-0) and [Hyperledger Composer](https://www.hyperledger.org/projects/composer), work in concert to create an open, standardized and enterprise-grade distributed ledger framework and code base.
 
 In this chapter, the explanation will be given on how to realize the optimization scheme explained in [General Strate](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric technology in a developmental environment.
 
-### 2) Key concept
-[More details 1](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Fabric%201.0%20Sample%20network.md)
-[More details 2](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Structure%20of%20Fabric.md)
+### 4.1) Key concept
+
 #### Anchor Peer
 A peer node on a channel that all other peers can discover and communicate with. Each Member on a channel has an anchor peer (or multiple anchor peers to prevent single point of failure), allowing for peers belonging to different Members to discover all existing peers on a channel.
 
@@ -31,8 +29,12 @@ Fabric-ca is the default Certificate Authority component, which issues certifica
 #### Leading Peer
 Each member can own multiple peers on each channel that it subscribes to. One of these peers serves as the leading peer for the channel, in order to communicate with the network ordering service on behalf of the member. The ordering service “delivers” blocks to the leading peer(s) on a channel, who then distribute them to other peers within the same member cluster.
 
+More details recommended to read:
+[Fabric Sample Network](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Fabric%201.0%20Sample%20network.md)
+[Structure of Fabric](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Structure%20of%20Fabric.md)
 
-### 3) Prerequisite 
+
+### 4.2) Prerequisite 
 The following are prerequisites for installing the required development tools:
 
     Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
@@ -45,9 +47,9 @@ The following are prerequisites for installing the required development tools:
     Go 1.9+ installation
     A code editor of your choice, we recommend VSCode
 
-[Short introduction about Docker](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Docker.md)
+[Short introduction about Docker](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Docker.md)
     
-### One: Curl
+#### 4.2.1) Curl
 
 #### Step 1：Check which version is the latest
 
@@ -70,9 +72,9 @@ $ sudo make install
 
 ```
 
-### Two: Docker-ce && Docker-Compose
+#### 4.2.2) Docker-ce && Docker-Compose
 
-#### Step 1: Install Docker
+##### Step 1: Install Docker
 
 [Official Website for Docker installed in Ubuntu](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#prerequisites)
 
@@ -84,7 +86,7 @@ $ docker --version
 $ docker-compose --version
 ```
 
-### Three: Install Go
+#### 4.2.3) Install Go
 
 #### Step 1: Install go
 
@@ -131,7 +133,7 @@ To check if the path really work:
 $ echo $PATH
 ```
 
-### Four: Node.js Runtime and NPM
+### 4.2.4） Node.js Runtime and NPM
 
 #### Step 1: Install nodejs & npm
 
