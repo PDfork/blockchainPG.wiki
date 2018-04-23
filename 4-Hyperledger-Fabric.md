@@ -34,7 +34,7 @@ More details recommended to read:
 [Structure of Fabric](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Structure%20of%20Fabric.md)
 
 
-### 4.2) Prerequisite 
+### 4.2) Technical Prerequisite 
 The following are prerequisites for installing the required development tools:
 
     Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
