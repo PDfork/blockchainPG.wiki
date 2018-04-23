@@ -31,6 +31,7 @@ Each member can own multiple peers on each channel that it subscribes to. One of
 
 More details recommended to read:
 [Fabric Sample Network](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Fabric%201.0%20Sample%20network.md)
+
 [Structure of Fabric](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Structure%20of%20Fabric.md)
 
 
