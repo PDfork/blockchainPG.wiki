@@ -1,5 +1,3 @@
-# Table of Contents:
-
 ## [[1 Motivation]]
 1) Distributed Optimization
 2) Blockchain
