@@ -135,7 +135,7 @@ To check if the path really work:
 $ echo $PATH
 ```
 
-### 4.2.4） Node.js Runtime and NPM
+#### 4.2.4）Node.js Runtime and NPM
 
 ##### Step 1: Install nodejs & npm
 
