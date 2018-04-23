@@ -25,9 +25,9 @@
    - Programming the Web Interface  
    - Running the Application
 5) Ready-To-Use Examples
-   - Auxiliary Scripts that make life easy  
+   - Auxiliary Scripts   
    - SumWebApp  
-   - The Closed Loop of Distributed Optimization  
+   - Distributed Optimization Demo: "Ethcoord"
 6) Troubleshooting
 ## [[4 Hyperledger Fabric]]
 1) Introduction to Hyperledger 
