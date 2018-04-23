@@ -51,11 +51,11 @@ The following are prerequisites for installing the required development tools:
     
 #### 4.2.1) Curl
 
-#### Step 1：Check which version is the latest
+##### Step 1：Check which version is the latest
 
 [Official Website for curl](https://curl.haxx.se/download.html)
 
-#### Step 2: Change the 7.52.1 into the latest version number 
+##### Step 2: Change the 7.52.1 into the latest version number 
 
 ```
 $ wget https://curl.haxx.se/download/curl-7.52.1.tar.gz
@@ -78,7 +78,7 @@ $ sudo make install
 
 [Official Website for Docker installed in Ubuntu](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#prerequisites)
 
-#### Step 2: Check the version
+##### Step 2: Check the version if it is the required
 
 ```
 $ docker --version
@@ -88,7 +88,7 @@ $ docker-compose --version
 
 #### 4.2.3) Install Go
 
-#### Step 1: Install go
+##### Step 1: Install go
 
 ```
 $ sudo add-apt-repository ppa:gophers/archive
@@ -101,14 +101,14 @@ This will give you the latest version of go
 $ snap install --classic go
 ```
 
-#### Step2: Check the version
+##### Step2: Check the version if it is the required
 
 ```
 $ go version
 ```
 the newest is 1.9.2
 
-#### Step 3: Set the correct gopath
+##### Step 3: Set the correct gopath
 
 ```
 $ sudo gedit ~/.profile
@@ -135,7 +135,7 @@ $ echo $PATH
 
 ### 4.2.4） Node.js Runtime and NPM
 
-#### Step 1: Install nodejs & npm
+##### Step 1: Install nodejs & npm
 
 ```
 $ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
@@ -145,7 +145,7 @@ $ sudo apt-get install -y nodejs
 $ sudo apt-get install -y build-essential
 ```
 
-#### Step 2: Check the version
+##### Step 2: Check the version
 
 ```
 $ node -v
