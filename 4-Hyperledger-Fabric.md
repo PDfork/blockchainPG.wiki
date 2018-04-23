@@ -30,13 +30,14 @@ Fabric-ca is the default Certificate Authority component, which issues certifica
 Each member can own multiple peers on each channel that it subscribes to. One of these peers serves as the leading peer for the channel, in order to communicate with the network ordering service on behalf of the member. The ordering service “delivers” blocks to the leading peer(s) on a channel, who then distribute them to other peers within the same member cluster.
 
 More details recommended to read:
+
 [Fabric Sample Network](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Fabric%201.0%20Sample%20network.md)
 
 [Structure of Fabric](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Structure%20of%20Fabric.md)
 
 
 ### 4.2) Technical Prerequisite 
-The following are prerequisites for installing the required development tools:
+According to the official website of Fabric, the followings are prerequisites for installing the required development tools:
 
     Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
     Docker Engine: Version 17.03 or higher
@@ -146,7 +147,7 @@ $ sudo apt-get install -y nodejs
 $ sudo apt-get install -y build-essential
 ```
 
-##### Step 2: Check the version
+##### Step 2: Check the version if it is the required
 
 ```
 $ node -v
