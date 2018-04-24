@@ -13,9 +13,10 @@ Each participating unit can communicate with a central entity to achieve the per
 
 
 ## 2) Blockchain
-
-
-
+Blockchain is a decentralized network consists of a constantly growing chain of ordered information like the blocks which also have timestamp, and a link to the previous block.These blocks are built in such a way that they cannot be modified once they've been recorded.To clarify it better, it means that once the information is there,it stays there,so you cannot go back and manipulate it somehow.For further information click on [here](https://blockchain.wtf/what-the-faq/what-is-blockchain/).
+Furthermore,in contrast with centralized networks which have a single point of data collection and are extremely susceptible to hacking,Blockchain technology, and in turn decentralization, is an effective way to work around this weakness. So, storing information on a peer-to-peer network is best in terms of security.
+One of the most important decisions that we would have to make to implement our project with blockchain technology is to decide on the framework that we can use to get things out faster or to build something on our own.There are different factors such as licensee,community,support model,activity,roadmap and ease of use that we have to take into account to choose our framework(for more in-depth look at factors,check out [here](https://medium.com/hyperlegendary/6-blockchain-frameworks-to-build-enterprise-blockchain-how-to-choose-them-2b7d50ba275c).
+Two of the leading platforms in this space are Ethereum and Hyperledger.[This blog](https://blockchaintrainingalliance.com/blogs/news/ethereum-vs-hyperledger) will give you a little more insight into the core paradigms of both these technologies which motivated us to choose them for the base of our research as well as our implementation.
 
 ## 3) Case Study
 Consider an industrial production complex where each individual plant exchanges the resources which can be Electricity,Fuel gas, steam and intermediates via networks;besides,the units keep their autonomy and each has its own model and constraints and also the economic performance indicator.
