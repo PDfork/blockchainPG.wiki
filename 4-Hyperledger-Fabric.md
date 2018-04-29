@@ -1,12 +1,12 @@
 ## Hyperledger
-Hyperledger is an open-source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chain, manufacturing and technology. These 185+ members and 8 ongoing projects, including [Hyperledger Fabric](https://www.hyperledger.org/hyperledger-fabric-1-0) and [Hyperledger Composer](https://www.hyperledger.org/projects/composer), work in concert to create an open, standardized and enterprise-grade distributed ledger framework and code base.
+Hyperledger is an open-source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chain, manufacturing, and technology. These 185+ members and 8 ongoing projects, including [Hyperledger Fabric](https://www.hyperledger.org/hyperledger-fabric-1-0) and [Hyperledger Composer](https://www.hyperledger.org/projects/composer), work in concert to create an open, standardized and enterprise-grade distributed ledger framework and code base.
 
 In this chapter, the explanation will be given on how to realize the optimization scheme explained in [General Strate](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric technology in a developmental environment.
 
 ### 4.1) Key concept
 
 #### Anchor Peer
-A peer node on a channel that all other peers can discover and communicate with. Each Member on a channel has an anchor peer (or multiple anchor peers to prevent single point of failure), allowing for peers belonging to different Members to discover all existing peers on a channel.
+A peer node on a channel that all other peers can discover and communicate with. Each Member on a channel has an anchor peer (or multiple anchor peers to prevent a single point of failure), allowing for peers belonging to different Members to discover all existing peers on a channel.
 
 #### Chaincode
 Chaincode is the term for smart contracts for the hyperledger framework, running on a ledger, to encode assets and the transaction instructions (business logic) for modifying the assets.
@@ -15,7 +15,7 @@ Chaincode is the term for smart contracts for the hyperledger framework, running
 A channel is a private blockchain overlay on a Fabric network, allowing for data isolation and confidentiality. A channel-specific ledger is shared across the peers in the channel, and transacting parties must be properly authenticated to a channel in order to interact with it. Channels are defined by a Configuration-Block.
 
 #### Concurrency Control Version Check(CCVC)
-Concurrency Control Version Check is a method of keeping state(i.e. more data on the blockchain) in sync across peers on a channel. Peers execute transactions in parallel, and before commitment to the ledger, peers check that the data read at execution time has not changed. If the data read for the transaction has changed between execution time and commitment time, then a Concurrency Control Version Check violation has occurred, and the transaction is marked as invalid on the ledger and values are not updated in the state database.
+Concurrency Control Version Check is a method of keeping state(i.e. more data on the blockchain) in sync across peers on a channel. Peers execute transactions in parallel, and before committing to the ledger, peers check that the data read at execution time has not changed. If the data read for the transaction has changed between execution time and commitment time, then a Concurrency Control Version Check violation has occurred, and the transaction is marked as invalid on the ledger and values are not updated in the state database.
 
 #### Consensus
 A broader term overarching the entire transactional flow, which serves to generate an agreement on the order and to confirm the correctness of the set of transactions constituting a block.
@@ -57,7 +57,7 @@ According to the official website of Fabric, the followings are prerequisites fo
 
 [Official Website for curl](https://curl.haxx.se/download.html)
 
-##### Step 2: Change the 7.52.1 into the latest version number 
+##### Step 2: Change the 7.52.1 to the latest version number 
 
 ```
 $ wget https://curl.haxx.se/download/curl-7.52.1.tar.gz
@@ -156,7 +156,7 @@ $ npm -v
 ```
 
  ## Installation of Hyperledger Fabric V1.0
-   Now that we have installed all prerequisites, we can compile and install fabric. First, clone fabric repo.
+   Now that we have installed all Technical Prerequisite, we can compile and install fabric. First, clone fabric repo.
 ```
 $ mkdir -p $GOPATH/src/github.com/hyperledger/
 
@@ -197,12 +197,12 @@ $ cd examples/e2e_cli/ && ./network_setup.sh up
 2. Start the orderer. 
 3. Start the peer. 
 4. Create channel configuration transaction and create a channel on orderer. 
-5. Join the peer to created channel. 
+5. Join the peer to the created channel. 
 6. Compile the chaincode and start executing. 
 7. Install and Instantiate the chaincode on the peer and invoke the chaincode
 #### Note: Run all commands for above tasks from 
 `$GOPATH/src/github.com/hyperledger/fabric/`
-First : Install prerequisites
+First: Install Technical Prerequisite
 Before we begin, if you haven’t already done so, you may wish to check that you have all the Prerequisites installed on the platform(s) on which you’ll be developing blockchain applications and/or operating Hyperledger Fabric.
 [Download the demo here](https://github.com/PDfork/blockchainPG/raw/master/Hyperledger/Local%20Optim.tar.gz).
 ### Start the network
