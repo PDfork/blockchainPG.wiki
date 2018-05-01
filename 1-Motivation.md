@@ -23,6 +23,7 @@ Each participating unit can communicate with a central entity to achieve the per
 
 ### References:
 [1] S. Wenzel, R. Paulen, G. Stojanovski, S. Krämer, B. Beisheim, and S.Engell, "Optimal resource allocation in industrial complexes by distributed optimization and dynamic pricing," - Autom., vol. 64, no. 6, pp. 428-442, Jan. 2016.
+
 [2] R. Halvgaard, L. Vandenberghe, N.K. Poulsen, H. Madsen and J. B. Jørgensen, “Distributed Model Predictive Control for Smart Energy Systems,” IEEE TRANSACTIONS ON SMART GRID, VOL. 7, NO. 3, pp.1675-1682, MAY 2016
 
 [3] P. Braun, L. Grüne, C. M. Kellett, S. R. Weller, and K. Worthmann,  “ Predictive Control of a Smart Grid: A Distributed Optimization Algorithm with Centralized Performance Properties,” IEEE 54th Annual Conference on Decision and Control (CDC), pp.5593-5598, December 15-18, 2015. Osaka, Japan 
