@@ -8,7 +8,7 @@ In the following the general strategy will be stated which is used to utilize th
 The overall goal of this optimization scheme is to find a method which can be used to realize the functionalities of [price-based coordination](https://github.com/PDfork/blockchainPG/wiki/1-Motivation) within blockchain technology.
 In this use case of an integrated chemical production site with multiple subsystems (factories), a coordinating unit is needed to ensure a balance between production and consumption of the shared resources. 
 
-By introducing the blockchain technology as a mean for the coordination, the general strategy is to use the blockchain itself as a global decentralized coordinator. The global coordination of all factories is done by a code inside of the blockchain which is accessible by all factories individually. The access to the blockchain is done by a local interface which is connected to the global code. Each local interface computes its optimal state for the shared resources w.r.t the current transfer price. The new values are sent to the global code on the blockchain and after a global price computation the local interface receives the new transfer price. Therefore we can define following relations:
+By introducing the blockchain technology as a mean for the coordination, the general strategy is to use the blockchain itself as a global decentralized coordinator. The global coordination of all factories is done by a code inside the blockchain which is accessible by all factories individually. The access to the blockchain is done by a local interface which is connected to the global code. Each local interface computes its optimal state for the shared resources w.r.t the current transfer price. The new values are sent to the global code on the blockchain and after a global price computation the local interface receives the new transfer price. Therefore we can define following relations:
 
 - Decentralized blockchain code as the coordinating entity
    - Responsible for the update of the transfer price
@@ -17,7 +17,7 @@ By introducing the blockchain technology as a mean for the coordination, the gen
    - Connected to the blockchain
    - Application for updating the states and receiving the transferred price
 
-In the implemented scheme, the objective functions according of each local optimizer are not solved but the analytical solutions of the problems are computed and used in each iteration (see figure below). This fulfills the purpose of keeping the focus on the realization of the general coordination and keeping the project overseeable. The following optimization scheme is implemented in the obtained solutions:
+In the implemented scheme, the objective functions of each local optimizer are not solved in every update step but the values of the analytical solutions of the problems are computed and used in each iteration (see figure below). This fulfills the purpose of keeping the focus on the realization of the general coordination and keeping the project overseeable. The following optimization scheme is implemented in the obtained solutions:
 
 1. Initialization of the shared resources and the transfer price λ
 2. Computation of the analytical solution of the optimization problem of the subsystems
@@ -38,7 +38,7 @@ In the figure below a basic example for the implementation with three subsystems
 
 ## 2.2) Used Technologies
 
-Although a huge variety of blockchain technologies is accessible by the general public not all of them can be used to accomplish the tasks specified in 2.1).
+Although a huge variety of blockchain technologies is accessible by the general public, not all of them can be used to accomplish the tasks specified in 2.1).
 The technologies which will be used in this project need to have the following specifications:
 - The technology must be usable in an experimental and developmental environment without connection to any global network
 - A high level of customizability is desired. The blockchain itself and the participants need to be modulated to fit to the needs of the project
