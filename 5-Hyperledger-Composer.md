@@ -1,28 +1,28 @@
-# 1.Introduction
+# 1) Introduction
 
 The current solution is based in Hyperledger Composer which is an instantiation of a Chaincode over a Hyperledger Fabric Network.
 
-## 1.1. Description of Hyperledger Composer
+## 1.1) Description of Hyperledger Composer
 
 Fabric is the Hyperledger version created to serve as a base for development of industrial and trading solutions. IBM, a supporter and developer of the system, created Composer which is intended to make easy and fast the deployment of blockchain systems by providing a REST API that can be accessed by HTTP commands such as POST or GET and JSON objects. This allows (by somehow hybridization) to expand the options to interact with the blockchain, such as mobile and web applications.
 
-## 1.2. Structure of Hyperledger Composer
+## 1.2) Structure of Hyperledger Composer
 
 Hyperledger Composer is installed over a Hyperledger Fabric network instance. This means that from the point of view of Fabric, Composer is a chain code (a piece of software routine installed over the Fabric Network).  Also, Hyperledger Fabric is installed over a Docker Network, which in turns means that for Docker Hyperledger Fabric is just a running service or application. Docker is a network of interconnected “containers”. A container is a piece of  software installed over the kernel of the Host OS  that allows to install and run applications without interfering or depending on the Host OS. A container can be understood as a Virtual Machine of small size. Also a fundamental concept of containers are the images. An image is a template that defines the functions and thus the behavior of the container. These images can be downloaded from the open repository or they can be constructed to meet specific needs. 
 
-# 2. Description of the developed system
+# 2) Description of the developed system
 
 The Docker network is based in docker-composer.yaml files where every participant with their specific roles and functions are described. To deploy the Composer network three files are needed:  
 
-## 1. Architecture of the network
+## 2.1) Architecture of the network
 
 A file with CTO extension where the structure of the database (blockchain) is described in terms of templates of the all participants of the system. A participant can be a user, an industry, a commodity, a currency, etc. 
 
-## 2. Permissions for each participant
+## 2.2) Permissions for each participant
 
 A file with ACL extension where the permissions to access, read, write or erase values to the blockchain are specified.  Only participants that have certain characteristics  can be assigned a permission (i.e. commodities cannot be assigned). 
 
-## 3. Logic of operation
+## 2.3) Logic of operation
 
 A JS file. Here is established how the blockchain system is going to operate. This is a top application that in fact is a chain code running over other chaincode (Composer).
 
@@ -32,9 +32,9 @@ The value of lambda is published in the chain so that every peer participant can
 
 To perform the last step, the chain is read form each peer with Python and the algorithm of the local optimization also can write back to the chain the updates of production.
 
-# 3. Sequence to deploy and test the system
+# 3) Sequence to deploy and test the system
 
-## 3.1. Installing all the requirements
+## 3.1) Installing all the requirements
 
 The web site of Hyperledger Github enlist the following as requirements needed:
 
@@ -50,7 +50,7 @@ The web site of Hyperledger Github enlist the following as requirements needed:
 
 • Python: 2.7.x • VSCode or other text editor.
 
-## 3.1.1. Sequence of installation
+## 3.1.1) Sequence of installation
 
 • npm install -g composer-cli ◦ npm install -g generator-hyperledger-composer ◦ npm install -g composer-rest-server ◦ npm install -g yo
 
@@ -117,13 +117,13 @@ If the system was stared before or if another Fabric network was deployed previo
 
 After these all containers and images are eliminated and a clean start up can be made. 
 
-## 3.2. Sequence of starting up the services 
+## 3.2) Sequence of starting up the services 
 
-### 3.2.1. Download the files
+### 3.2.1) Download the files
 
 Since the network was already created, there is only need to deploy the system then to start it. So first the folder production-network should be downloaded and unzipped inside the fabric-tools folder. The final result after compiling the composer definition is a file with a .bna extension (business network archive).  This file has to be downloaded from the git repository and placed inside the produc-network folder. 
 
-### 3.2.2. Sequence to start the system
+### 3.2.2) Sequence to start the system
 
 From inside the fabric-tools folder, open a terminal an run 
 
@@ -164,7 +164,7 @@ By launching the REST API, the system will ask for a credential. Provide the adm
 
 CAUTION. After completed all the previous steps, the host will work as a web server instantiated in the terminal where all the commands were executed. Then that terminal MUST NEVER get closed. At least for the time the system would work.
 
-# 4. Definition of the blockchain database
+# 4) Definition of the Blockchain Database
 
 The definition of the blockchain can be founded in the cto file. This system has:
 
