@@ -1,14 +1,14 @@
 # 1) Introduction
 
-The current solution is based in Hyperledger Composer which is an instantiation of a Chaincode over a Hyperledger Fabric Network.
+The usage of Composer is an other solution with the Hyperledger framework. In the following parts the application interface Composer is further described, the deployment of the network and the implementation of the application is given step by step.
 
 ## 1.1) Description of Hyperledger Composer
 
-Fabric is the Hyperledger version created to serve as a base for development of industrial and trading solutions. IBM, a supporter and developer of the system, created Composer which is intended to make easy and fast the deployment of blockchain systems by providing a REST API that can be accessed by HTTP commands such as POST or GET and JSON objects. This allows (by somehow hybridization) to expand the options to interact with the blockchain, such as mobile and web applications.
+Fabric is the Hyperledger version created to serve as a base for development of industrial and trading solutions. IBM, a supporter and developer of the system, created Composer which is intended to make the deployment of blockchain systems easy and fast by providing a REST API that can be accessed by HTTP commands such as POST or GET and JSON objects. This allows more possibilities to interact with the blockchain, such as mobile and web applications.
 
 ## 1.2) Structure of Hyperledger Composer
 
-Hyperledger Composer is installed over a Hyperledger Fabric network instance. This means that from the point of view of Fabric, Composer is a chain code (a piece of software routine installed over the Fabric Network).  Also, Hyperledger Fabric is installed over a Docker Network, which in turns means that for Docker Hyperledger Fabric is just a running service or application. Docker is a network of interconnected “containers”. A container is a piece of  software installed over the kernel of the Host OS  that allows to install and run applications without interfering or depending on the Host OS. A container can be understood as a Virtual Machine of small size. Also a fundamental concept of containers are the images. An image is a template that defines the functions and thus the behavior of the container. These images can be downloaded from the open repository or they can be constructed to meet specific needs. 
+Hyperledger Composer is installed over a Hyperledger Fabric network instance. This means that from the point of view of Fabric, Composer is a chaincode (a piece of software routine installed over the Fabric Network).  Also, Hyperledger Fabric is installed over a Docker Network, which in turns means that for Docker Hyperledger Fabric is just a running service or application. Docker is a network of interconnected “containers”. A container is a piece of  software installed over the kernel of the Host OS  that allows to install and run applications without interfering or depending on the Host OS. A container can be understood as a Virtual Machine of small size. Also a fundamental concept of containers are the images. An image is a template that defines the functions and thus the behavior of the container. These images can be downloaded from the open repository or they can be constructed to meet specific needs. 
 
 # 2) Description of the developed system
 
