@@ -108,7 +108,7 @@ Note that the RPC flag is important for connecting to the web interface!
 * `geth [flags] console`: Starts the server with a Javascript console, information will be displayed in between the commands.
 * `geth [flags] attach ipc:{node#}/geth.ipc`: Attaches a console to an already running server.
 
-## 4) Web Application with Truffle
+## 3.4) Web Application with Truffle
 For the web application the webpack of Truffle is used. It can be installed in any directory via the command `truffle unbox webpack`.   
 The structure of the directories is the following:   
 - `/app`: Location for the webinterface (Javascript application and HTML/CSS webpage)   
@@ -142,7 +142,7 @@ To run the application each node needs to start their web applications which is 
 This will pack your application together and run the web page with the specified settings. The webpage can then be accessed by the default link http://localhost:8080 or by its increments 8081, 8082 and so on, if you run multiple webpacks on one machine.
 
 
-## 5) Ready-To-Use Examples
+## 3.5) Ready-To-Use Examples
 ### Auxiliary Scripts
 Initialize and set up a network with 3 nodes by using the two **init** and **start** shell scripts. These scripts can be executed by typing:   
 - `bash init.sh`   
@@ -171,7 +171,7 @@ http://localhost:8082
 4. Now the system is fully functional and can be used
 
 
-## 6) Troubleshooting
+## 3.6) Troubleshooting
 1. Issue: *Block exceeds Gas Limit*   
 Reinitialize the geth network by deleting the chaindata directories from each node and initialize it again with the `init.sh` script.
 2. Issue: *Connection to the Smart Contract is not working*   
