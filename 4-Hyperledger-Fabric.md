@@ -268,8 +268,7 @@ Run the following command to install the chaincode:
 ```
  peer chaincode install -n mycc -v 1.0 -p github.com/chaincode/chain
 ```
-###  Instantiate the Chaincode on the Channel
- In the following, we will initialize the chaincode on the channel, set the endorsement policy for the chaincode and launch a chaincode container for the targeted peer. Please notice the -P argument: This is our policy where we specify the required level of endorsement for a transaction against this chaincode to be validated.
+In the following, we will instantiate the chaincode on the channel, set the endorsement policy for the chaincode and launch a chaincode container for the targeted peer. Please notice the -P argument: This is our policy where we specify the required level of endorsement for a transaction against this chaincode to be validated.
 - Be sure to replace the $CHANNEL_NAME environment variable if you have not exported it
 - If you did not install your chaincode with a name of mycc, then modify that argument as well
 
