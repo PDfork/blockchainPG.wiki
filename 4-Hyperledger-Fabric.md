@@ -235,8 +235,7 @@ If the command executes successful you will see the following
 ```
 root@0d78bb69300d:/opt/gopath/src/github.com/hyperledger/fabric/peer#
 ```
-### Next
-We are going to add the generated channel configuration transaction artifact to the Create Channel Configuration Transaction section (we called it channel.tx) to the orderer as a part of the Create Channel Request.
+Before joining the channel, we are going to add the generated channel configuration transaction artifact to the Create Channel Configuration Transaction section (we called it channel.tx) to the orderer as a part of the Create Channel Request.
 
 - The channel.tx file is mounted in the channel artifacts directory within the CLI container
 - As a result, in the following we pass the full path for the file as well as the path for the orderer ca-cert in order to verify the TLS handshake
