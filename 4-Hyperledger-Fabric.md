@@ -2,7 +2,7 @@ Hyperledger is an open-source collaborative effort created to advance cross-indu
 
 In this chapter, the explanation will be given on how to realize the optimization scheme explained in [2 General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric in a developmental environment.
 
-### 4.1) Key Concept
+## 4.1) Key Concept
 
 #### Anchor Peer
 A peer node on a channel that all other peers can discover and communicate with. Each member on a channel has an anchor peer (or multiple anchor peers to prevent a single point of failure), allowing for peers belonging to different members to discover all existing peers on a channel.
@@ -35,8 +35,8 @@ More details recommended to read:
 [Structure of Fabric](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Structure%20of%20Fabric.md)
 
 
-### 4.2) Technical Requirements
-According to the official website of Fabric, the followings are prerequisites for installing the required development tools:
+## 4.2) Technical Requirements
+According to the official website of Fabric the following specifications are prerequisites for installing the required development tools:
 
     Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
     Docker Engine: Version 17.03 or higher
@@ -48,15 +48,15 @@ According to the official website of Fabric, the followings are prerequisites fo
     Go 1.9+ installation
     A code editor of your choice, we recommend VSCode
 
-[Short introduction about Docker](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Docker.md)
+[A short introduction to Docker](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Docker.md)
     
-#### 4.2.1) Curl
+### Installation of Curl
 
-##### Step 1：Check which version is the latest
+Step 1：Check which version is the latest
 
 [Official Website for curl](https://curl.haxx.se/download.html)
 
-##### Step 2: Change the 7.52.1 to the latest version number 
+Step 2: Change the 7.52.1 to the latest version number 
 
 ```
 $ wget https://curl.haxx.se/download/curl-7.52.1.tar.gz
@@ -73,13 +73,13 @@ $ sudo make install
 
 ```
 
-#### 4.2.2) Docker-ce && Docker-Compose
+### Installation of Docker-ce & Docker-Compose
 
-##### Step 1: Install Docker
+Step 1: Install Docker
 
 [Official Website for Docker installed in Ubuntu](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#prerequisites)
 
-##### Step 2: Check the version if it is the required
+Step 2: Check the version if it is the required
 
 ```
 $ docker --version
@@ -87,9 +87,9 @@ $ docker --version
 $ docker-compose --version
 ```
 
-#### 4.2.3) Install Go
+###  Installation of Go
 
-##### Step 1: Install go
+Step 1: Install go
 
 ```
 $ sudo add-apt-repository ppa:gophers/archive
@@ -102,14 +102,14 @@ This will give you the latest version of go
 $ snap install --classic go
 ```
 
-##### Step2: Check the version if it is the required
+Step2: Check the version if it is the required
 
 ```
 $ go version
 ```
 the newest is 1.9.2
 
-##### Step 3: Set the correct gopath
+Step 3: Set the correct gopath
 
 ```
 $ sudo gedit ~/.profile
@@ -134,9 +134,9 @@ To check if the path really work:
 $ echo $PATH
 ```
 
-#### 4.2.4）Node.js Runtime and NPM
+### Installation of Node.js Runtime & NPM
 
-##### Step 1: Install nodejs & npm
+Step 1: Install nodejs & npm
 
 ```
 $ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
@@ -146,7 +146,7 @@ $ sudo apt-get install -y nodejs
 $ sudo apt-get install -y build-essential
 ```
 
-##### Step 2: Check the version if it is the required
+Step 2: Check the version if it is the required
 
 ```
 $ node -v
@@ -154,8 +154,8 @@ $ node -v
 $ npm -v
 ```
 
- ## Installation of Hyperledger Fabric V1.0
-   Now that we have installed all Technical Prerequisite, we can compile and install fabric. First, clone fabric repo.
+### Installation of Hyperledger Fabric V1.0
+   Now that we have installed all other technical prerequisites, we can compile and install fabric. First, clone fabric repo.
 ```
 $ mkdir -p $GOPATH/src/github.com/hyperledger/
 
@@ -189,7 +189,7 @@ $ cd examples/e2e_cli/ && ./network_setup.sh up
 |_____| |_| \_| |____/          |_____| |_____| |_____|
 
 ```
-### 4.3) Development Environment Using Hyperledger Fabric 
+## 4.3) Development Environment Using Hyperledger Fabric 
 
  To start a development environment, we need to perform the following tasks:
 1. Create genesis block for the orderer. 
@@ -206,13 +206,13 @@ Before we begin, if you haven’t already done so, you may wish to check that yo
 [Download the demo here](https://github.com/PDfork/blockchainPG/raw/master/Hyperledger/Local%20Optim.tar.gz).
 ### Start the network
 We want to go through the commands manually in order to expose the syntax and functionality of each call.
-#### Step1:
+Step1:
 Open a Terminal: 
 run the following command:
 ```
 docker-compose -f docker-compose-cli.yaml up -d
 ```
-#### Environment variables
+### Environment variables
 For the following CLI commands against peer0.org1.example.com to work, we need to preface our commands with the four environment variables given below. These variables for peer0.org1.example.com are baked into the CLI container, therefore we can operate without passing them. However, if you want to send calls to other peers or the orderer, then you will need to provide these values accordingly. Inspect the docker-compose-base.yaml for the specific paths:
 #### Step2 
 
