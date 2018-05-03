@@ -1,33 +1,32 @@
-## Hyperledger
-Hyperledger is an open-source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chain, manufacturing, and technology. These 185+ members and 8 ongoing projects, including [Hyperledger Fabric](https://www.hyperledger.org/hyperledger-fabric-1-0) and [Hyperledger Composer](https://www.hyperledger.org/projects/composer), work in concert to create an open, standardized and enterprise-grade distributed ledger framework and code base.
+Hyperledger is an open-source collaborative effort created to advance cross-industrial blockchain technologies. It is a global collaboration hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chain, manufacturing and technology. The 185+ members and 8 ongoing projects, including [Hyperledger Fabric](https://www.hyperledger.org/hyperledger-fabric-1-0) and [Hyperledger Composer](https://www.hyperledger.org/projects/composer), work in concert to create an open, standardized and enterprise-grade distributed ledger framework and code base.
 
-In this chapter, the explanation will be given on how to realize the optimization scheme explained in [General Strate](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric technology in a developmental environment.
+In this chapter, the explanation will be given on how to realize the optimization scheme explained in [2 General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric in a developmental environment.
 
-### 4.1) Key concept
+### 4.1) Key Concept
 
 #### Anchor Peer
-A peer node on a channel that all other peers can discover and communicate with. Each Member on a channel has an anchor peer (or multiple anchor peers to prevent a single point of failure), allowing for peers belonging to different Members to discover all existing peers on a channel.
+A peer node on a channel that all other peers can discover and communicate with. Each member on a channel has an anchor peer (or multiple anchor peers to prevent a single point of failure), allowing for peers belonging to different members to discover all existing peers on a channel.
 
 #### Chaincode
-Chaincode is the term for smart contracts for the hyperledger framework, running on a ledger, to encode assets and the transaction instructions (business logic) for modifying the assets.
+Chaincode is the term for smart contracts in the hyperledger framework, running on a ledger, to encode assets and the transaction instructions for modifying the assets.
 
 #### Channel
-A channel is a private blockchain overlay on a Fabric network, allowing for data isolation and confidentiality. A channel-specific ledger is shared across the peers in the channel, and transacting parties must be properly authenticated to a channel in order to interact with it. Channels are defined by a Configuration-Block.
+A channel is a private blockchain overlay on a Fabric network allowing for data isolation and confidentiality. A channel-specific ledger is shared across the peers in the channel and transacting parties must be properly authenticated on a channel in order to interact with it. Channels are defined by a Configuration Block.
 
-#### Concurrency Control Version Check(CCVC)
-Concurrency Control Version Check is a method of keeping state(i.e. more data on the blockchain) in sync across peers on a channel. Peers execute transactions in parallel, and before committing to the ledger, peers check that the data read at execution time has not changed. If the data read for the transaction has changed between execution time and commitment time, then a Concurrency Control Version Check violation has occurred, and the transaction is marked as invalid on the ledger and values are not updated in the state database.
+#### Concurrency Control Version Check (CCVC)
+Concurrency Control Version Check is a method of keeping a state in synchronization across peers on a channel. Peers execute transactions in parallel and before committing to the ledger, peers check that the data read at execution time do not have changed. If the data read for the transaction have changed between execution time and commitment time, a Concurrency Control Version Check violation has occurred and the transaction is marked as invalid on the ledger and values are not updated in the state database.
 
 #### Consensus
-A broader term overarching the entire transactional flow, which serves to generate an agreement on the order and to confirm the correctness of the set of transactions constituting a block.
+A broader term concerning the entire transactional flow which serves to generate an agreement on the order of the data and to confirm the correctness of the set of transactions constituting a block.
 
 #### Current State
-The current state of the ledger represents the latest values for all keys ever included in its chain transaction log. Peers commit the latest values to ledger current state for each valid transaction included in a processed block. Since current state represents all latest key values known to the channel, it is sometimes referred to as World State. Chaincode executes transaction proposals against current state data.
+The current state of the ledger represents the latest values for all keys included in its chain transaction log. Peers commit the latest values to the current ledger state for each valid transaction included in a processed block. Since the current state represents all latest key values known to the channel, it is sometimes referred to as World State.
 
 #### Fabric-ca
-Fabric-ca is the default Certificate Authority component, which issues certificates to network member organizations and their users. The CA issues one root certificate (rootCert) to each member, one enrollment certificate (eCert) to each authorized user, and a number of transaction certificates (tCerts) for each eCert.
+Fabric-ca is the default Certificate Authority component which issues certificates to network member organizations and their users. The CA issues one root certificate (rootCert) to each member, one enrollment certificate (eCert) to each authorized user and a number of transaction certificates (tCerts) for each eCert.
 
 #### Leading Peer
-Each member can own multiple peers on each channel that it subscribes to. One of these peers serves as the leading peer for the channel, in order to communicate with the network ordering service on behalf of the member. The ordering service “delivers” blocks to the leading peer(s) on a channel, who then distribute them to other peers within the same member cluster.
+Each member can own multiple peers on each channel that it subscribes to. One of these peers serves as the leading peer for the channel in order to communicate with the network ordering service on behalf of the member. The ordering service deliver blocks to the leading peer(s) on a channel which then distribute them to other peers within the same member cluster.
 
 More details recommended to read:
 
@@ -36,7 +35,7 @@ More details recommended to read:
 [Structure of Fabric](https://github.com/PDfork/blockchainPG/blob/master/Hyperledger/Fabric/Structure%20of%20Fabric.md)
 
 
-### 4.2) Technical Prerequisite 
+### 4.2) Technical Requirements
 According to the official website of Fabric, the followings are prerequisites for installing the required development tools:
 
     Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
@@ -190,7 +189,7 @@ $ cd examples/e2e_cli/ && ./network_setup.sh up
 |_____| |_| \_| |____/          |_____| |_____| |_____|
 
 ```
-### 4) Development Environment Using Hyperledger Fabric 
+### 4.3) Development Environment Using Hyperledger Fabric 
 
  To start a development environment, we need to perform the following tasks:
 1. Create genesis block for the orderer. 
@@ -310,7 +309,7 @@ peer chaincode invoke -o orderer.example.com:7050  --tls --cafile /opt/gopath/sr
 ```
 peer chaincode query -n mycc -c '{"Args":["query","Lambda"]}' -C myc
 ```
-## Troubleshooting
+### 4.4) Troubleshooting
 Always start your network fresh. Use the following command to remove artifacts, crypto, containers and chaincode images
 ```
 ./byfn.sh -m down
