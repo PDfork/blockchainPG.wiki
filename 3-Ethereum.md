@@ -1,6 +1,6 @@
 In simple words, [Ethereum](https://www.ethereum.org/) is an open-source platform based on the blockchain technology that enables developers to build and deploy decentralized applications.
 
-In this chapter, the necessary steps will be given on how to implement the optimization scheme explained in [General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy).
+In this chapter, the necessary steps will be given on how to implement the optimization scheme explained in the previous chapter [General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy).
 
 ## 3.1) Explanation of the used Frameworks and Applications
 
