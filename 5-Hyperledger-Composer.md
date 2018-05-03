@@ -45,7 +45,7 @@ The web site of Hyperledger Github enlist the following as requirements needed:
 • npm: v5.x • git: 2.9.x or higher   
 • Python: 2.7.x • VSCode or other text editor  
 
-## 3.1.1) Sequence of installation
+### Sequence of installation
 ```
 npm install -g composer-cli   
 npm install -g generator-hyperledger-composer   
@@ -101,11 +101,11 @@ After these all containers and images are eliminated and a clean start up can be
 
 ## 3.2) Sequence of starting up the services 
 
-### 3.2.1) Download the files
+### Download the files
 
 The network is now running, therefore the system needs to be deployed in the network. First, the folder `production-network` should be downloaded and unzipped inside the `fabric-tools`-folder. The final result after compiling the composer definition is a file with a `.bna` (business network archive) extension. This file has to be downloaded from the git repository and placed inside the `production-network` folder. 
 
-### 3.2.2) Sequence to start the system
+### Sequence to start the system
 
 From inside the `fabric-tools` folder, open a terminal an run the following:   
 `./startFabric.sh`   
