@@ -17,14 +17,15 @@ Different units, which can have the role of producers or consumers, take part in
 
 ### 3.2) Industrial Production Site
 The production plants, which can belong to different companies, are combined to a production site which is supervised by a central site management, also called coordinator. Each plant is optimized according to its own optimization problem and each optimization problem is coupled to the network by a Lagrangian term called the transfer-price. Only the strongly connected network of shared resources links the plants on the site together. Because of the limited storage capacity, it is necessary to balance the quantities that are fed to or taken from the network. The central site management has only limited influence about the individual plants and their local optimizers, but it has the ability to adjust the transfer-price in each iteration for the shared resources in this distributed production site, so while the plants keep their autonomy, the central management can give incentives to change the individual operation in order to contribute to balanced networks in the production site [1].
-In order to realize the price-based coordination, the optimization scheme is introduced in the [next part](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy). Furthermore, the price-based coordination is further explained in the following [paper](https://www.degruyter.com/downloadpdf/j/auto.2016.64.issue-6/auto-2016-0003/auto-2016-0003.pdf).
+In order to realize the price-based coordination, the optimization scheme is introduced in the section of the [general strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy). Furthermore, the price-based coordination is elaborately explained in [1].
 
-### References:
-[1] S. Wenzel, R. Paulen, G. Stojanovski, S. Krämer, B. Beisheim, and S.Engell, "Optimal resource allocation in industrial complexes by distributed optimization and dynamic pricing," - Autom., vol. 64, no. 6, pp. 428-442, Jan. 2016.
+### Reference:
+[[1]](https://www.degruyter.com/downloadpdf/j/auto.2016.64.issue-6/auto-2016-0003/auto-2016-0003.pdf) S. Wenzel, R. Paulen, G. Stojanovski, S. Krämer, B. Beisheim, and S.Engell, "Optimal resource allocation in industrial complexes by distributed optimization and dynamic pricing," - Autom., vol. 64, no. 6, pp. 428-442, Jan. 2016.
 
+### Additional Resources:
 [2] R. Halvgaard, L. Vandenberghe, N.K. Poulsen, H. Madsen and J. B. Jørgensen, “Distributed Model Predictive Control for Smart Energy Systems,” IEEE TRANSACTIONS ON SMART GRID, VOL. 7, NO. 3, pp.1675-1682, MAY 2016
 
-[3] P. Braun, L. Grüne, C. M. Kellett, S. R. Weller, and K. Worthmann,  “ Predictive Control of a Smart Grid: A Distributed Optimization Algorithm with Centralized Performance Properties,” IEEE 54th Annual Conference on Decision and Control (CDC), pp.5593-5598, December 15-18, 2015. Osaka, Japan 
+[3] P. Braun, L. Grüne, C. M. Kellett, S. R. Weller, and K. Worthmann,  “ Predictive Control of a Smart Grid: A Distributed Optimization Algorithm with Centralized Performance Properties,” IEEE 54th Annual Conference on Decision and Control (CDC), pp.5593-5598, December 15-18, 2015. Osaka, Japan
 
 
 
