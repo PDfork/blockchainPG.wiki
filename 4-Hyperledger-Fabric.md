@@ -1,6 +1,6 @@
 Hyperledger is an open-source collaborative effort created to advance cross-industrial blockchain technologies. It is a global collaboration hosted by The Linux Foundation, including leaders in finance, banking, Internet of Things, supply chain, manufacturing and technology. The 185+ members and 8 ongoing projects, including [Hyperledger Fabric](https://www.hyperledger.org/hyperledger-fabric-1-0) and [Hyperledger Composer](https://www.hyperledger.org/projects/composer), work in concert to create an open, standardized and enterprise-grade distributed ledger framework and code base.
 
-In this chapter, the explanation will be given on how to realize the optimization scheme explained in [2 General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric in a developmental environment.
+In this chapter, the explanation will be given on how to realize the optimization scheme explained in the chapter [General Strategy](https://github.com/PDfork/blockchainPG/wiki/2-General-Strategy) using Hyperledger Fabric in a developmental environment.
 
 ## 4.1) Key Concept
 
