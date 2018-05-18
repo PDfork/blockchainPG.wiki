@@ -1,6 +1,6 @@
 # 1) Introduction
 
-The usage of Composer is an other solution with the Hyperledger framework. In the following parts the application interface Composer is further described, the deployment of the network and the implementation of the application is given step by step.
+Hyperledger Composer is the blockchain industrial solution developed by the Linux Foundations in conjuction with IBM. Composer is a software that runs over an instantiation of Fabric. In the following parts the application interface Composer is further described, the deployment of the network and the implementation of the application is given step by step.
 
 ## 1.1) Description of Hyperledger Composer
 
